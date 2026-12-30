@@ -1,0 +1,6 @@
+* text=auto eol=lf
+# Some byte-level pins intentionally cover the upstream bytes.
+third-party/licenses/* -text
+app/src/main/assets/runtime.json -text
+*.png binary
+*.webp binary

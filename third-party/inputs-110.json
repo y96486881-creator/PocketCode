@@ -1,0 +1,116 @@
+{
+  "aapt": {
+    "version": "16.0.0.4-4",
+    "url": "https://packages.termux.dev/apt/termux-main/pool/main/a/aapt/aapt_16.0.0.4-4_aarch64.deb",
+    "bytes": 448996,
+    "sha256": "4933bbe27e9aa6c566f317015f42776890b2b90fbc2a0503db6be59a7d37a889"
+  },
+  "aapt2": {
+    "version": "16.0.0.4-4",
+    "url": "https://packages.termux.dev/apt/termux-main/pool/main/a/aapt2/aapt2_16.0.0.4-4_aarch64.deb",
+    "bytes": 964248,
+    "sha256": "1b3e4d716670d78fed4a66e04a1ba92827a36fe3000e9bef98208392f3100050"
+  },
+  "abseil-cpp": {
+    "version": "20260817.0",
+    "url": "https://packages.termux.dev/apt/termux-main/pool/main/a/abseil-cpp/abseil-cpp_20260817.0_aarch64.deb",
+    "bytes": 1214712,
+    "sha256": "b698963bb7096494ad928ce89cd869a53e6adf0b05f5f407b40fda9c85c6e2b0"
+  },
+  "bash": {
+    "version": "5.3.20",
+    "url": "https://packages.termux.dev/apt/termux-main/pool/main/b/bash/bash_5.3.20_aarch64.deb",
+    "bytes": 956852,
+    "sha256": "26b5b3ab5b0ac0e3b372ac1e7ddd89270519c1eb25b88fe4175485c2de8086b2"
+  },
+  "curl": {
+    "version": "8.24.0-1",
+    "url": "https://packages.termux.dev/apt/termux-main/pool/main/c/curl/curl_8.24.0-1_aarch64.deb",
+    "bytes": 248024,
+    "sha256": "cce9ea69a61eef29e6343200f40a85d1a2192f7f62022a5327e21c03f79fe2c2"
+  },
+  "fmt": {
+    "version": "1:12.2.1",
+    "url": "https://packages.termux.dev/apt/termux-main/pool/main/f/fmt/fmt_1:12.2.1_aarch64.deb",
+    "bytes": 183684,
+    "sha256": "562111c110ef5b8ebdfd0688c8d63c890aa255e0091567d2fabbe86f49a0b537"
+  },
+  "jq": {
+    "version": "1.8.2",
+    "url": "https://packages.termux.dev/apt/termux-main/pool/main/j/jq/jq_1.8.2_aarch64.deb",
+    "bytes": 184516,
+    "sha256": "0eac323797c5d70c35f5fb935c58b5fd7528937584a1aebbd5c5b965d1663afa"
+  },
+  "libandroid-shmem": {
+    "version": "0.7",
+    "url": "https://packages.termux.dev/apt/termux-main/pool/main/liba/libandroid-shmem/libandroid-shmem_0.7_aarch64.deb",
+    "bytes": 7216,
+    "sha256": "0da3a24d558b93c92bcf8d611e0826a99ff96e396b148e6cdf33b47c47c57ff6"
+  },
+  "libandroid-spawn-static": {
+    "version": "0.3",
+    "url": "https://packages.termux.dev/apt/termux-main/pool/main/liba/libandroid-spawn-static/libandroid-spawn-static_0.3_aarch64.deb",
+    "bytes": 4004,
+    "sha256": "bbbf60f22fea99dd9924430f1e7cb8f48c3591dd9626771516773be4a7f60728"
+  },
+  "libandroid-spawn": {
+    "version": "0.3",
+    "url": "https://packages.termux.dev/apt/termux-main/pool/main/liba/libandroid-spawn/libandroid-spawn_0.3_aarch64.deb",
+    "bytes": 15216,
+    "sha256": "7988fa788ef48ab5da9660443905a2e4099ac36221739d72f5c39acc644b4d1c"
+  },
+  "libiconv": {
+    "version": "1.19.1",
+    "url": "https://packages.termux.dev/apt/termux-main/pool/main/libi/libiconv/libiconv_1.19.1_aarch64.deb",
+    "bytes": 562252,
+    "sha256": "a1c6323eff4f660e16ae6f5832356444b3269c19a4f61146355a49e7c4be5ed1"
+  },
+  "libpng": {
+    "version": "1.6.59",
+    "url": "https://packages.termux.dev/apt/termux-main/pool/main/libp/libpng/libpng_1.6.59_aarch64.deb",
+    "bytes": 195892,
+    "sha256": "32d61f0b1a60cf7283aa3a80e288737493df2c6b84c8c749606b77c94a10f2b2"
+  },
+  "libprotobuf": {
+    "version": "2:36.2-1",
+    "url": "https://packages.termux.dev/apt/termux-main/pool/main/libp/libprotobuf/libprotobuf_2:36.2-1_aarch64.deb",
+    "bytes": 1433000,
+    "sha256": "daa3b9169e094644ba95c35d40a5cc283473144decc7dae8396c49cc51440815"
+  },
+  "libzopfli": {
+    "version": "1.0.3-5",
+    "url": "https://packages.termux.dev/apt/termux-main/pool/main/libz/libzopfli/libzopfli_1.0.3-5_aarch64.deb",
+    "bytes": 119064,
+    "sha256": "95cd7cb2209fbafb25825f5fcd4f86f021512175608e038b1c3d8d3fa0a4fe40"
+  },
+  "make": {
+    "version": "4.4.1-1",
+    "url": "https://packages.termux.dev/apt/termux-main/pool/main/m/make/make_4.4.1-1_aarch64.deb",
+    "bytes": 240436,
+    "sha256": "beb7ac00ee4f9958ec8e584ac1b2e1612c549425674ab2aa197d343594bcc5a3"
+  },
+  "ndk-sysroot": {
+    "version": "30",
+    "url": "https://packages.termux.dev/apt/termux-main/pool/main/n/ndk-sysroot/ndk-sysroot_30_aarch64.deb",
+    "bytes": 1996888,
+    "sha256": "73502f9b04fce210c430c83bf9ae2b8e332ba5c319f3eb94a61ba5cef090f787"
+  },
+  "oniguruma": {
+    "version": "6.9.10-1",
+    "url": "https://packages.termux.dev/apt/termux-main/pool/main/o/oniguruma/oniguruma_6.9.10-1_aarch64.deb",
+    "bytes": 136460,
+    "sha256": "93675574c560cd2f75b32f0bd2fdaa693419dd6ac0e6c71c26ce5fd928cae1c5"
+  },
+  "openjdk-17": {
+    "version": "17.0.21.1",
+    "url": "https://packages.termux.dev/apt/termux-main/pool/main/o/openjdk-17/openjdk-17_17.0.21.1_aarch64.deb",
+    "bytes": 96280964,
+    "sha256": "2a5d2dd9da2bca153877b664a100495262562c4a7bb6c850b00c1d6412b4c6b8"
+  },
+  "sqlite": {
+    "version": "3.55.0",
+    "url": "https://packages.termux.dev/apt/termux-main/pool/main/s/sqlite/sqlite_3.55.0_aarch64.deb",
+    "bytes": 694640,
+    "sha256": "b287917d2ccf5aa1427c45d4284d7a655e7d2e29ce9ce46e965242ed139680fe"
+  }
+}

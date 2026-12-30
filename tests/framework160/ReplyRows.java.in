@@ -1,0 +1,52 @@
+package dev.spike.codex;
+
+import static dev.spike.codex.Framework160.ok;
+import static dev.spike.codex.TimelineAdapter.*;
+
+/** Use production adapter methods with one visible row and a recording list. */
+final class ReplyRows {
+    private final TimelineWindow window = new TimelineWindow(true);
+    private final MessageSelection selection = new MessageSelection();
+    private final Runnable ticker = () -> {};
+    private String active = "";
+    private boolean readOnly, following, dragging;
+    private int notifications;
+    private static class ViewGroup extends View {
+        ViewGroup() { super(null); }
+        @Override View getChildAt(int i) { return i<0 || i>=getChildCount() ? null : super.getChildAt(i); }
+        void removeCallbacks(Runnable r) {}
+        void postDelayed(Runnable r, int delay) {}
+        int getPaddingTop() { return 0; }
+        void setSelectionFromTop(int at, int offset) {}
+    }
+    private final ViewGroup list = new ViewGroup();
+    private static class ViewHolder {
+        final int type;
+        String key;
+        final View root = new View(null);
+        ViewHolder(int type) { this.type=type; root.setTag(this); }
+        boolean bind(String id) { key=id; return false; }
+    }
+    void notifyDataSetChanged() { notifications++; }
+    void bottom() {}
+
+    // ADAPTER_METHODS
+
+    void check() {
+        SessionState s = new SessionState();
+        SessionState.Row row = new SessionState.Row("回复","**已完成**");
+        row.streaming = true;
+        s.rows.put("reply",row);
+        update(s,true);
+        View live = getView(0,null,list);
+        list.addView(live);
+        update(s,false);
+        ok(notifications==1 && ((ViewHolder)live.getTag()).type==LIVE,"stable stream avoids list rebuild");
+        row.streaming = false; // Deliberately leave revision unchanged.
+        update(s,false);
+        ok(notifications==2,"visible LIVE mismatch notifies without revision change");
+        View answer = getView(0,live,list);
+        ok(answer!=live && ((ViewHolder)answer.getTag()).type==ANSWER,"reject recycled LIVE for final Markdown");
+        ok(getView(0,answer,list)==answer,"reuse matching ANSWER holder");
+    }
+}

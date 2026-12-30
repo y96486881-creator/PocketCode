@@ -1,0 +1,236 @@
+package dev.spike.codex;
+import java.util.*;
+import java.util.function.*;
+import android.content.Context;
+import android.text.*;
+import android.view.Gravity;
+import android.view.WindowManager;
+import android.view.inputmethod.EditorInfo;
+import dev.spike.codex.GroupChecks.Group;
+
+class Preferences {
+    final Map<String,String> store = new HashMap<>();
+    boolean hasToken(String id){return false;}
+    String text(String k,String fallback){return store.getOrDefault(k,fallback);}
+    void put(String k,String v){store.put(k,v);}
+    void remove(String k){store.remove(k);}
+}
+class SessionRunner extends Context {
+    ProviderStore providers=new ProviderStore();
+    Preferences settings=new Preferences();
+    SessionState s=new SessionState();
+    String status="",local="session",project="sample",key="",sent="";
+    List<String> pendingImages=new ArrayList<>();
+    Profile profile;
+    boolean busy,engineBusy,oracleNext;
+    Object rpc;
+    int stagingImages,stops;
+    String title="修复目录",token="job-1";
+    String stopToken(){return token;}
+    String taskName(){return title;}
+    void stop(){stops++;}
+    int contractGeneration;
+    FakeKit kit=new FakeKit();
+    String projectKey(){return project;}
+    ProviderStore.Entry activeProvider(){return providers.active();}
+    void persistProviders(){settings.put("profiles_v1",providers.toJson());}
+    void closeEngine(){}
+    void refreshContract(){}
+    void change(){}
+    void save(boolean ignored){settings.put("plan/"+local,""+s.plan);}
+    boolean queueMode(){return false;}
+    boolean hasSavedOrSessionKey(String id){return false;}
+    void watchNetwork(){}
+    void eraseKey(){}
+    Profile preferences(){return profile;}
+    boolean canFollow(){return false;}
+    boolean follow(String message){throw new AssertionError();}
+    boolean runLocal(String cmd){throw new AssertionError();}
+    boolean stageProfile(Profile a, Profile b){throw new AssertionError();}
+    void togglePinModel(String m){providers.togglePinModel(activeProvider().id,m);}
+    void fetchModels(String id,String base,String secret,Consumer<ModelCatalog.Result> cb){
+        cb.accept(new ModelCatalog.Result(true,200,5,List.of("tts-1","chat-a","chat-b"),""));
+    }
+    boolean saveProvider(String id,String label,Profile p,String secret,boolean remember,boolean activate){
+        providers.upsert(id,label,p,activate); key=secret;profile=p;persistProviders();return true;
+    }
+    void validateComposer(String text,Runnable ok){if(Handoff.count(text)<=Handoff.LIMIT)ok.run();}
+    void send(String message,boolean compact){
+        if(!configured() || !sent.isEmpty())throw new AssertionError("bad dispatch");
+        sent=message;engineBusy=true;
+    }
+    void projects(Consumer<List<String>> cb){cb.accept(List.of(project,"second"));}
+    void newChat(String p){project=p;}
+    String diagnostics(){return "";}
+    String safeText(String s){return s;}
+    boolean providerBusy(String id){return busy && id.equals(providers.activeId);}
+    boolean projectBusy(String name){return busy && project.equals(name);}
+    void exported(String ignored){}
+    boolean safeProjectText(String message){return true;}
+    String blocked(Operation op){return op.blocked(new RunRegistry<>(),local,project,s.plan,busyNow());}
+    void sendChoice(String message){sent=message;engineBusy=true;}
+    void answer(UserQuestion q,boolean skip){q.sent=true;}
+    // ENGINE_METHODS
+}
+class FakeKit {
+    FakeKit layer=this,sdk=this;
+    final Set<String> absent=new HashSet<>();
+    boolean missing(String... names){for(String name:names)if(absent.contains(name))return true;return false;}
+    boolean shared(){return false;}
+    boolean absentTermux(){return true;}
+    String label(){return "SDK";}
+}
+class DiagnosticsPanel {
+    DiagnosticsPanel(MainActivity ui){}
+    void group(Group g){}
+    void doctor(){}
+    void checkConnection(){}
+    void probe(){}
+    void report(boolean nativeReport){}
+    void telemetry(){}
+}
+class MainActivity extends Context {
+    final ThemeTokens tokens=ThemeTokens.LIGHT;
+    SessionRunner engine=new SessionRunner();
+    LinearLayout messages=col(),controls=row(),suggestScroll=row();
+    ScrollView welcomeScroll=new ScrollView(this);
+    EditText input=new EditText(this);
+    TextView attachBtn,modeBtn,details,submit;
+    String outcome="";
+    static final String DEFAULT_CHIPS="常用语";
+    MainActivity timeline=this;
+    int heightPixels=600;
+    MainActivity getResources(){return this;}
+    MainActivity getDisplayMetrics(){return this;}
+    void ready(){
+        SessionRunner e=engine;
+        SessionState s=e.s;
+        // SUBMIT_READY
+    }
+    void bottom(){}
+    void candidates(boolean show){suggestScroll.setVisibility(show?View.VISIBLE:View.GONE);}
+    void composer(boolean full){composing=full;}
+    boolean composing;
+    TextView count=new TextView(this),expand=new TextView(this),compactCount=new TextView(this);
+    void copyText(String text,String message){outcome=text;}
+    void fullLog(String title,String text){outcome="log:"+text;}
+    int updates;
+    void updateMeters(SessionRunner owner){updates++;}
+    void options(LinearLayout box){metricOptions(box,engine);}
+    void render(){}
+    void renderImageBar(){}
+    void executeSlash(SlashCommands.Parsed p){throw new AssertionError();}
+    void toast(String s){}
+    boolean live(){return true;}
+    void requestName(boolean b){outcome="new";}
+    void openFileExplorer(){outcome="files";}
+    void openImports(){outcome="imports";}
+    void workspaceLocation(){outcome="location";}
+    void chooseOutputs(){outcome="outputs";}
+    void pickImage(){}
+    void attachExternal(){outcome="external";}
+    void referenceProject(){outcome="mention";}
+    void pickZip(){}
+    void exportZip(){}
+    void importFile(){outcome="import";}
+    void insertReference(String value){}
+    void resetPermissions(int level){}
+    void providerManager(){outcome="accounts";}
+    void initAgents(){}
+    void ruleDialog(){outcome="rules";}
+    void editChips(){outcome="chips";}
+    void preferences(){}
+    void sendMode(){}
+    void skillPanel(){outcome="skills";}
+    void mcpManager(){}
+    void confirm(String title,String msg,Runnable accept){throw new AssertionError("unexpected confirmation");}
+    void toggleRoot(Runnable refresh){outcome="explicit root review";}
+    void editAgentsMd(){}
+    void crashMenu(){}
+    void sdkMenu(){outcome="sdk";}
+    void openInspection(){outcome="inspection";}
+    void openCheckpoints(){outcome="checkpoints";}
+    void showText(String title,String text,boolean share){}
+    boolean asking;
+    static class ClipData {
+        String content;
+        int getItemCount(){return content==null?0:1;}
+        ClipData getItemAt(int index){return this;}
+        String getText(){return content;}
+        ClipData getPrimaryClip(){return this;}
+    }
+    final ClipData clipboard=new ClipData();
+    ClipData getSystemService(Class<ClipData> type){return clipboard;}
+    View section(LinearLayout box,int id,String title){
+        TextView heading=label(title,16,0,true);
+        box.addView(heading);
+        return heading;
+    }
+    // PROVIDER_FORM
+    void handle(LinearLayout body){}
+    void decorate(TextView v,int id,int color,int size){}
+    Integer icon(int id,int color,int size){return id;}
+    void styleField(EditText e){}
+    void buttonType(TextView v,boolean primary){}
+    TextView safetyNote(){return label(getString(R.string.main_send_03),12,0,false);}
+    PocketDialog dialog(int icon){return new PocketDialog(this,icon);}
+    void showContextSheet(){outcome="metrics";}
+    void explain(LinearLayout box,String text){box.addView(label(text,12,0,false));}
+    void pad(View v,int h,int y){}
+    void weight(LinearLayout row,View v){row.addView(v);}
+    void spacer(LinearLayout l,int i){}
+    int dp(int n){return n;}
+    Object shape(int c,int r,int b){return null;}
+    Object lp(int x,int y){return null;}
+    LinearLayout col(){return new LinearLayout(this);}
+    LinearLayout row(){return col();}
+    void ripple(View v,int r){}
+    ImageView vector(int id,int color,int size){return new ImageView(this);}
+    TextView label(String s,int sp,int c,boolean bold){TextView t=new TextView(this);t.setText(s);return t;}
+    void start(){buildOnboardingCard();}
+    void compose(){
+        // CONTROLS
+    }
+    // ACTIVITY_METHODS
+}
+class SignalArt {
+    static class Check { Check(MainActivity ui){} }
+    static class Rail { void bind(boolean a,boolean b){} }
+}
+class WorkspacePanel {
+    static void recent(MainActivity ui,BottomSheet d,LinearLayout list){list.addView(ui.label("README.md",14,0,false));}
+}
+class DeliveryPanel {
+    DeliveryPanel(MainActivity ui,Dialog dialog){}
+    static void tint(Switch v,ThemeTokens t){}
+    void addTo(LinearLayout body){}
+    void addPreference(LinearLayout body){}
+    static boolean auto(SessionRunner e){return true;}
+    void cleanup(){}
+}
+class SettingsSheet {
+    MainActivity ui;
+    ThemeTokens t;
+    SessionRunner engine;
+    BottomSheet dialog;
+    ScrollView scroll;
+    LinearLayout column;
+    Group selected;
+    Map<Group,View> headings=new EnumMap<>(Group.class);
+    List<Runnable> refreshers=new ArrayList<>();
+    SettingsSheet(MainActivity activity){ui=activity;t=ui.tokens;engine=ui.engine;}
+    String summary(Group g){return engine.project+" · 内部目录";}
+    void repair(RootGate gate){}
+    void batteryGuide(){}
+    void systemPage(String ignored){}
+    boolean battery(Context c){return false;}
+    void theme(){}
+    void guide(){}
+    void notifications(){ui.outcome="notify";}
+    void form(int i){ui.outcome="form"+i;}
+    void runtime(){ui.outcome="runtime";}
+    void packageEntry(boolean b){}
+    void storage(){}
+    void gitImport(){}
+    // SETTINGS_METHODS
+}

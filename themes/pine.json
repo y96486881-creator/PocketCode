@@ -1,0 +1,7 @@
+{
+  "base": "light",
+  "accent": "#135043",
+  "accentSurface": "#DFF3EB",
+  "radius": 22,
+  "spacing": 9
+}

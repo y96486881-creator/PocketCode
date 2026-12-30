@@ -1,0 +1,612 @@
+{
+  "scope": "packaging inputs",
+  "termux_recipe_commit": "ca9be023f39d9ed1bd3c4116f20e3c4a4b9646c1",
+  "termux_recipe_archive": "https://codeload.github.com/termux/termux-packages/tar.gz/ca9be023f39d9ed1bd3c4116f20e3c4a4b9646c1",
+  "termux_recipe_archive_sha256": "2d6df28eb2644b374c8fea46e679dba2e7c3bdf535bdfcf970f368aff16d7cbf",
+  "native": [
+    {
+      "package": "codex",
+      "version": "0.180.0",
+      "files": [
+        "codex"
+      ],
+      "license": "Apache-2.0，含 MIT 声明",
+      "binary_url": "https://packages.termux.dev/apt/termux-main/pool/main/c/codex/codex_0.180.0_aarch64.deb",
+      "binary_sha256": "60c1bb82bde444d4e8cc6ba1acc260ef70cffc6be76b83d32c3741a5907ba9c0",
+      "source_url": "https://github.com/openai/codex/archive/refs/tags/rust-v0.180.0.tar.gz",
+      "source_sha256_from_recipe": "fe7c2c5b7f594c902a23098c88529020372ad0f48227b2a01c16a15c7a6d115d",
+      "source_verified_locally": true,
+      "recipe_url": "https://github.com/termux/termux-packages/tree/ca9be023f39d9ed1bd3c4116f20e3c4a4b9646c1/packages/codex"
+    },
+    {
+      "package": "git",
+      "version": "2.98.0",
+      "files": [
+        "git",
+        "git-remote-http"
+      ],
+      "license": "GPL-2.0-only，另含 sha1dc 声明",
+      "binary_url": "https://packages.termux.dev/apt/termux-main/pool/main/g/git/git_2.98.0_aarch64.deb",
+      "binary_sha256": "0ee2a62781abe2e85e2268d3eeae3d9478b60ebdf9639447b731c7b4ec3b8fe7",
+      "source_url": "https://www.kernel.org/pub/software/scm/git/git-2.98.0.tar.xz",
+      "source_sha256_from_recipe": "e47d8a27b093a7f1c3bb7dd0b11af9a9f187b14b62349033f45e7e3c7ad15725",
+      "source_verified_locally": true,
+      "recipe_url": "https://github.com/termux/termux-packages/tree/ca9be023f39d9ed1bd3c4116f20e3c4a4b9646c1/packages/git"
+    },
+    {
+      "package": "ripgrep",
+      "version": "16.0.0",
+      "files": [
+        "rg"
+      ],
+      "license": "MIT 或 Unlicense",
+      "binary_url": "https://packages.termux.dev/apt/termux-main/pool/main/r/ripgrep/ripgrep_16.0.0_aarch64.deb",
+      "binary_sha256": "b24d44fd66baf62aeee78c12fabe9dcac6424add0daa271645312d4276be9f59",
+      "source_url": "https://github.com/BurntSushi/ripgrep/archive/refs/tags/16.0.0.tar.gz",
+      "source_sha256_from_recipe": "17e7a1a0db80ed9618a0963c7ae4aecb8fce25c70cf7ebed514daf2b38a0d153",
+      "source_verified_locally": false,
+      "recipe_url": "https://github.com/termux/termux-packages/tree/ca9be023f39d9ed1bd3c4116f20e3c4a4b9646c1/packages/ripgrep"
+    },
+    {
+      "package": "openssl",
+      "version": "1:4.1.1",
+      "files": [
+        "libcrypto.so.4",
+        "libssl.so.4"
+      ],
+      "license": "Apache-2.0",
+      "binary_url": "https://packages.termux.dev/apt/termux-main/pool/main/o/openssl/openssl_1:4.1.1_aarch64.deb",
+      "binary_sha256": "7fc9cc8ce4e8212cabb70d782dbfdebffab1a42a5f9aee15b706be19e51a5368",
+      "source_url": "https://github.com/openssl/openssl/releases/download/openssl-4.1.1/openssl-4.1.1.tar.gz",
+      "source_sha256_from_recipe": "cb6a1080edd2f71fd0cf785d57df479fe67998aa166151f407cb50e50db8fc62",
+      "source_verified_locally": false,
+      "recipe_url": "https://github.com/termux/termux-packages/tree/ca9be023f39d9ed1bd3c4116f20e3c4a4b9646c1/packages/openssl"
+    },
+    {
+      "package": "libiconv",
+      "version": "1.19.1",
+      "files": [
+        "libiconv.so"
+      ],
+      "license": "库为 LGPL-2.1-or-later",
+      "binary_url": "https://packages.termux.dev/apt/termux-main/pool/main/libi/libiconv/libiconv_1.19.1_aarch64.deb",
+      "binary_sha256": "a1c6323eff4f660e16ae6f5832356444b3269c19a4f61146355a49e7c4be5ed1",
+      "source_url": "https://ftp.gnu.org/pub/gnu/libiconv/libiconv-1.19.1.tar.gz",
+      "source_sha256_from_recipe": "9a06844846d664d7122161700c10a64480d7c7bcead3091925a785b38c91edab",
+      "source_verified_locally": true,
+      "recipe_url": "https://github.com/termux/termux-packages/tree/ca9be023f39d9ed1bd3c4116f20e3c4a4b9646c1/packages/libiconv"
+    },
+    {
+      "package": "libcurl",
+      "version": "8.24.0-1",
+      "files": [
+        "libcurl.so"
+      ],
+      "license": "curl 许可",
+      "binary_url": "https://packages.termux.dev/apt/termux-main/pool/main/libc/libcurl/libcurl_8.24.0-1_aarch64.deb",
+      "binary_sha256": "b3c1eda3d9a32abeb81086e795cddfb61d97158d3fa167b894718922e29179e0",
+      "source_url": "https://github.com/curl/curl/releases/download/curl-8_24_0/curl-8.24.0.tar.xz",
+      "source_sha256_from_recipe": "fc2186817a3966cc99567da5d7284bcd5ed0538d654a634f666ebeeeebe4b174",
+      "source_verified_locally": false,
+      "recipe_url": "https://github.com/termux/termux-packages/tree/ca9be023f39d9ed1bd3c4116f20e3c4a4b9646c1/packages/libcurl"
+    },
+    {
+      "package": "libnghttp2",
+      "version": "1.72.0",
+      "files": [
+        "libnghttp2.so"
+      ],
+      "license": "MIT",
+      "binary_url": "https://packages.termux.dev/apt/termux-main/pool/main/libn/libnghttp2/libnghttp2_1.72.0_aarch64.deb",
+      "binary_sha256": "59107923beae72abd5f11fed7172b427e107aa9bff83e9a484ce68a49a1e1043",
+      "source_url": "https://github.com/nghttp2/nghttp2/releases/download/v1.72.0/nghttp2-1.72.0.tar.xz",
+      "source_sha256_from_recipe": "19c0d906518f5bdd83d15a682380c5feada51af719ba80060d0d8b770ee7ef6e",
+      "source_verified_locally": false,
+      "recipe_url": "https://github.com/termux/termux-packages/tree/ca9be023f39d9ed1bd3c4116f20e3c4a4b9646c1/packages/libnghttp2"
+    },
+    {
+      "package": "libnghttp3",
+      "version": "1.20.0",
+      "files": [
+        "libnghttp3.so"
+      ],
+      "license": "MIT",
+      "binary_url": "https://packages.termux.dev/apt/termux-main/pool/main/libn/libnghttp3/libnghttp3_1.20.0_aarch64.deb",
+      "binary_sha256": "92a887d0df5ad3a725dd79d6c7c24319ca47b8e1c3d33539136bccaac17b4cfa",
+      "source_url": "https://github.com/ngtcp2/nghttp3/releases/download/v1.20.0/nghttp3-1.20.0.tar.xz",
+      "source_sha256_from_recipe": "f1a1e398cf4351e9f9949165cb8e5051888762e1c69dc0b0d47deb348d1d7864",
+      "source_verified_locally": false,
+      "recipe_url": "https://github.com/termux/termux-packages/tree/ca9be023f39d9ed1bd3c4116f20e3c4a4b9646c1/packages/libnghttp3"
+    },
+    {
+      "package": "libngtcp2",
+      "version": "1.27.0",
+      "files": [
+        "libngtcp2_crypto_ossl.so",
+        "libngtcp2.so"
+      ],
+      "license": "MIT",
+      "binary_url": "https://packages.termux.dev/apt/termux-main/pool/main/libn/libngtcp2/libngtcp2_1.27.0_aarch64.deb",
+      "binary_sha256": "30a30e1ad4d539fb9c2d9885bb22577c10014b9feceff8d3068e1641fb2bf5fd",
+      "source_url": "https://github.com/ngtcp2/ngtcp2/releases/download/v1.27.0/ngtcp2-1.27.0.tar.gz",
+      "source_sha256_from_recipe": "de9ca2a5b23715d465af6345272155a629fff0c4cd61e2cf4d60d1605dd22f77",
+      "source_verified_locally": false,
+      "recipe_url": "https://github.com/termux/termux-packages/tree/ca9be023f39d9ed1bd3c4116f20e3c4a4b9646c1/packages/libngtcp2"
+    },
+    {
+      "package": "libssh2",
+      "version": "1.11.1-3",
+      "files": [
+        "libssh2.so"
+      ],
+      "license": "BSD-3-Clause",
+      "binary_url": "https://packages.termux.dev/apt/termux-main/pool/main/libs/libssh2/libssh2_1.11.1-3_aarch64.deb",
+      "binary_sha256": "7116d89d473ea508412204f9ee3cb318274bacd96b49218b3d4193778aa3e0f8",
+      "source_url": "https://www.libssh2.org/download/libssh2-1.11.1.tar.gz",
+      "source_sha256_from_recipe": "d9ec76cbe34db98eec3539fe2c899d26b0c837cb3eb466a56b0f109cabf658f7",
+      "source_verified_locally": false,
+      "recipe_url": "https://github.com/termux/termux-packages/tree/ca9be023f39d9ed1bd3c4116f20e3c4a4b9646c1/packages/libssh2"
+    },
+    {
+      "package": "pcre2",
+      "version": "10.50",
+      "files": [
+        "libpcre2-8.so"
+      ],
+      "license": "BSD-3-Clause WITH PCRE2-exception，JIT 见原文",
+      "binary_url": "https://packages.termux.dev/apt/termux-main/pool/main/p/pcre2/pcre2_10.50_aarch64.deb",
+      "binary_sha256": "969ac071b689f7b18aff3443270be8ad87d10c55378de7d0acae86399fb292ee",
+      "source_url": "https://github.com/PCRE2Project/pcre2/releases/download/pcre2-10.50/pcre2-10.50.tar.bz2",
+      "source_sha256_from_recipe": "7fab184d17d8f24f52deb4eb3782af7484541913cbc75295c5d292b1cf9e1a1d",
+      "source_verified_locally": false,
+      "recipe_url": "https://github.com/termux/termux-packages/tree/ca9be023f39d9ed1bd3c4116f20e3c4a4b9646c1/packages/pcre2"
+    },
+    {
+      "package": "zlib",
+      "version": "1.4",
+      "files": [
+        "libz.so.1.4"
+      ],
+      "license": "Zlib",
+      "binary_url": "https://packages.termux.dev/apt/termux-main/pool/main/z/zlib/zlib_1.4_aarch64.deb",
+      "binary_sha256": "e3027565ae50bcd8ba5113c988b589754ae192c9cc3e6afbe3e4ed7c06b2598e",
+      "source_url": "https://github.com/madler/zlib/releases/download/v1.4/zlib-1.4.tar.xz",
+      "source_sha256_from_recipe": "4f11c512053d7bab8d9e9b89bde3575add3e4c50a383b42ef6cb837035fc5a7c",
+      "source_verified_locally": false,
+      "recipe_url": "https://github.com/termux/termux-packages/tree/ca9be023f39d9ed1bd3c4116f20e3c4a4b9646c1/packages/zlib"
+    },
+    {
+      "package": "zstd",
+      "version": "1.6.0",
+      "files": [
+        "libzstd.so.1.6.0"
+      ],
+      "license": "BSD 或 GPLv2，Termux 配方标记 GPL-2.0",
+      "binary_url": "https://packages.termux.dev/apt/termux-main/pool/main/z/zstd/zstd_1.6.0_aarch64.deb",
+      "binary_sha256": "c487af7d68664585cc5187330acc7a7a054614cb742fcbb1d8a62e214bb3368a",
+      "source_url": "https://codeload.github.com/facebook/zstd/tar.gz/refs/tags/v1.6.0",
+      "source_sha256_from_recipe": "289bb207935e5b4f241239f9832e665fa6b9636c3f87f479e125371e13842b8e",
+      "source_verified_locally": true,
+      "recipe_url": "https://github.com/termux/termux-packages/tree/ca9be023f39d9ed1bd3c4116f20e3c4a4b9646c1/packages/zstd"
+    },
+    {
+      "package": "ca-certificates",
+      "version": "1:2026.12.03",
+      "files": [
+        "cert.pem"
+      ],
+      "license": "MPL-2.0",
+      "binary_url": "https://packages.termux.dev/apt/termux-main/pool/main/c/ca-certificates/ca-certificates_1:2026.12.03_all.deb",
+      "binary_sha256": "88f0589eed0543064cf74b3c327e5dfe17a83dd00081e285c778872fddce7540",
+      "source_url": "https://curl.se/ca/cacert-2026-12-03.pem",
+      "source_sha256_from_recipe": "e356a5219f234da64b8589947e3a6f1ed9fc0906358c8d354d804bf3c0ff2f12",
+      "source_verified_locally": true,
+      "recipe_url": "https://github.com/termux/termux-packages/tree/ca9be023f39d9ed1bd3c4116f20e3c4a4b9646c1/packages/ca-certificates"
+    }
+  ],
+  "java": [
+    {
+      "artifact": "annotations-13.0.jar",
+      "sha256": "ace2a10dc8e2d5fd34925ecac03e4988b2c0f851650c94b8cef49ba1bd111478",
+      "usage": "android-build",
+      "maven_pom": "https://repo.maven.apache.org/maven2/org/jetbrains/annotations/13.0/annotations-13.0.pom",
+      "license": "Apache-2.0"
+    },
+    {
+      "artifact": "json-20250517.jar",
+      "sha256": "3ea61b2a06e31edf1c91134fe9106b0ebb16628be169f3db75bc7a2b06b45796",
+      "usage": "desktop-test",
+      "maven_pom": "https://repo.maven.apache.org/maven2/org/json/json/20250517/json-20250517.pom",
+      "license": "Public Domain"
+    },
+    {
+      "artifact": "kotlin-stdlib-1.9.10.jar",
+      "sha256": "55e989c512b80907799f854309f3bc7782c5b3d13932442d0379d5c472711504",
+      "usage": "android-build",
+      "maven_pom": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-stdlib/1.9.10/kotlin-stdlib-1.9.10.pom",
+      "license": "Apache-2.0"
+    },
+    {
+      "artifact": "kotlin-stdlib-jdk7-1.9.10.jar",
+      "sha256": "ac6361bf9ad1ed382c2103d9712c47cdec166232b4903ed596e8876b0681c9b7",
+      "usage": "android-build",
+      "maven_pom": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-stdlib-jdk7/1.9.10/kotlin-stdlib-jdk7-1.9.10.pom",
+      "license": "Apache-2.0"
+    },
+    {
+      "artifact": "kotlin-stdlib-jdk8-1.9.10.jar",
+      "sha256": "a4c74d94d64ce1abe53760fe0389dd941f6fc558d0dab35e47c085a11ec80f28",
+      "usage": "android-build",
+      "maven_pom": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-stdlib-jdk8/1.9.10/kotlin-stdlib-jdk8-1.9.10.pom",
+      "license": "Apache-2.0"
+    },
+    {
+      "artifact": "okhttp-4.12.0.jar",
+      "upstreamSha256": "b1050081b14bb7a3a7e55a4d3ef01b5dcfabc453b4573a4fc019767191d5f4e0",
+      "sha256": "009baf4ad05fc883ce3543a49d3ed99e62452e7ccf6b2a39dacc9b42e1f12047",
+      "modification": "PocketCode 1.2.0 no-log adapter, see tools/no-log/prepare.py",
+      "usage": "android-build",
+      "maven_pom": "https://repo.maven.apache.org/maven2/com/squareup/okhttp3/okhttp/4.12.0/okhttp-4.12.0.pom",
+      "license": "Apache-2.0"
+    },
+    {
+      "artifact": "okio-jvm-3.6.0.jar",
+      "sha256": "67543f0736fc422ae927ed0e504b98bc5e269fda0d3500579337cb713da28412",
+      "usage": "android-build",
+      "maven_pom": "https://repo.maven.apache.org/maven2/com/squareup/okio/okio-jvm/3.6.0/okio-jvm-3.6.0.pom",
+      "license": "Apache-2.0"
+    }
+  ],
+  "supplemental_licenses": {
+    "rusty-v8-152.2.0": "https://raw.githubusercontent.com/openai-oss-forks/rusty_v8/90a65f887a0c0f048f3784afbcb320b373c8a2e0/LICENSE",
+    "v8-LICENSE": "https://chromium.googlesource.com/v8/v8/+/refs/heads/main/LICENSE?format=TEXT",
+    "Ratatui-MIT": "https://raw.githubusercontent.com/ratatui/ratatui/v0.29.0/LICENSE",
+    "openssl-release-license": "https://raw.githubusercontent.com/openssl/openssl/openssl-4.1.1/LICENSE.txt",
+    "kotlin-1.9.10-NOTICE": "https://raw.githubusercontent.com/JetBrains/kotlin/v1.9.10/license/NOTICE.txt",
+    "MPL-2.0": "https://www.mozilla.org/media/MPL/2.0/index.815ca599c9df.txt",
+    "OkHttp-4.12.0": "https://raw.githubusercontent.com/square/okhttp/parent-4.12.0/LICENSE.txt",
+    "ripgrep-MIT": "https://raw.githubusercontent.com/BurntSushi/ripgrep/16.0.0/LICENSE-MIT",
+    "ripgrep-UNLICENSE": "https://raw.githubusercontent.com/BurntSushi/ripgrep/16.0.0/UNLICENSE",
+    "icu79.1": "https://raw.githubusercontent.com/unicode-org/icu/release-79.1/LICENSE",
+    "libcxx": "https://raw.githubusercontent.com/llvm/llvm-project/main/libcxx/LICENSE.TXT",
+    "sqlite": "https://www.sqlite.org/copyright.html"
+  },
+  "toolchain_recipe_commit": "3e60af37b0a19f8681552473f0c16f2d5531a9a3",
+  "toolchain_recipe_archive_sha256": "f9b96c384fd480a7303f490cce2ce9213c7fa28adba6f1e0b41cbb0cbe52bed2",
+  "toolchain_recipe_archive": "https://codeload.github.com/termux/termux-packages/tar.gz/3e60af37b0a19f8681552473f0c16f2d5531a9a3",
+  "runtime090": [
+    {
+      "package": "c-ares",
+      "version": "1.34.9",
+      "files": [
+        "libcares.so"
+      ],
+      "script_tree": null,
+      "binary_url": "https://packages.termux.dev/apt/termux-main/pool/main/c/c-ares/c-ares_1.34.9_aarch64.deb",
+      "binary_sha256": "623d84855e176f3f2a415d24c0e1d2f529356f4b5439bb3313e6d7ff0da4585c",
+      "recipe_url": "https://github.com/termux/termux-packages/tree/3e60af37b0a19f8681552473f0c16f2d5531a9a3/packages/c-ares",
+      "license": "MIT",
+      "texts": [
+        "c-ares-LICENSE.txt"
+      ]
+    },
+    {
+      "package": "gdbm",
+      "version": "1.26-1",
+      "files": [
+        "libgdbm.so",
+        "libgdbm_compat.so"
+      ],
+      "script_tree": null,
+      "binary_url": "https://packages.termux.dev/apt/termux-main/pool/main/g/gdbm/gdbm_1.26-1_aarch64.deb",
+      "binary_sha256": "c378de833aae3cf41f3028491ea11836479d9833ab653edc27d0c0e0e691d5c5",
+      "recipe_url": "https://github.com/termux/termux-packages/tree/3e60af37b0a19f8681552473f0c16f2d5531a9a3/packages/gdbm",
+      "license": "GPL-3.0",
+      "texts": [
+        "GPL-3.0.txt"
+      ]
+    },
+    {
+      "package": "libandroid-posix-semaphore",
+      "version": "0.1-4",
+      "files": [
+        "libandroid-posix-semaphore.so"
+      ],
+      "script_tree": null,
+      "binary_url": "https://packages.termux.dev/apt/termux-main/pool/main/liba/libandroid-posix-semaphore/libandroid-posix-semaphore_0.1-4_aarch64.deb",
+      "binary_sha256": "0efa8677a0166315ba4e685863712eba0ca0a1732827492f38226e2723730c7a",
+      "recipe_url": "https://github.com/termux/termux-packages/tree/3e60af37b0a19f8681552473f0c16f2d5531a9a3/packages/libandroid-posix-semaphore",
+      "license": "MIT",
+      "texts": [
+        "libandroid-posix-semaphore-LICENSE.txt"
+      ]
+    },
+    {
+      "package": "libandroid-support",
+      "version": "29-1",
+      "files": [
+        "libandroid-support.so"
+      ],
+      "script_tree": null,
+      "binary_url": "https://packages.termux.dev/apt/termux-main/pool/main/liba/libandroid-support/libandroid-support_29-1_aarch64.deb",
+      "binary_sha256": "f2f145d6135ad4843ac9670153be3e3944dc1e6f1736d46d2306c28f2b86f517",
+      "recipe_url": "https://github.com/termux/termux-packages/tree/3e60af37b0a19f8681552473f0c16f2d5531a9a3/packages/libandroid-support",
+      "license": "Apache-2.0, MIT",
+      "texts": [
+        "libandroid-support-LICENSE.txt"
+      ]
+    },
+    {
+      "package": "libbz2",
+      "version": "1.0.8-8",
+      "files": [
+        "libbz2.so.1.0.8"
+      ],
+      "script_tree": null,
+      "binary_url": "https://packages.termux.dev/apt/termux-main/pool/main/libb/libbz2/libbz2_1.0.8-8_aarch64.deb",
+      "binary_sha256": "4335d7f060650b0aabef545d1334c2f9f280223d5962e13c24a00ec934b794ba",
+      "recipe_url": "https://github.com/termux/termux-packages/tree/3e60af37b0a19f8681552473f0c16f2d5531a9a3/packages/libbz2",
+      "license": "BSD",
+      "texts": [
+        "libbz2-LICENSE.txt"
+      ]
+    },
+    {
+      "package": "libc++",
+      "version": "30",
+      "files": [
+        "libc++_shared.so"
+      ],
+      "script_tree": null,
+      "binary_url": "https://packages.termux.dev/apt/termux-main/pool/main/libc/libc++/libc++_30_aarch64.deb",
+      "binary_sha256": "53d0b84a7ba7459024257cb94d5b136fe13ef858567f65a8064b35950799f2ca",
+      "recipe_url": "https://github.com/termux/termux-packages/tree/3e60af37b0a19f8681552473f0c16f2d5531a9a3/packages/libc++",
+      "license": "LLVM 例外、NCSA 与 MIT",
+      "texts": [
+        "libc++-LICENSE.txt"
+      ]
+    },
+    {
+      "package": "libexpat",
+      "version": "2.11.0",
+      "files": [
+        "libexpat.so.1.14.0"
+      ],
+      "script_tree": null,
+      "binary_url": "https://packages.termux.dev/apt/termux-main/pool/main/libe/libexpat/libexpat_2.11.0_aarch64.deb",
+      "binary_sha256": "ac744cb7cd047997da4410ca11d356ca9c952aa474b14a0032414d5677e0fbf1",
+      "recipe_url": "https://github.com/termux/termux-packages/tree/3e60af37b0a19f8681552473f0c16f2d5531a9a3/packages/libexpat",
+      "license": "MIT",
+      "texts": [
+        "libexpat-LICENSE.txt"
+      ]
+    },
+    {
+      "package": "libffi",
+      "version": "3.8.3",
+      "files": [
+        "libffi.so"
+      ],
+      "script_tree": null,
+      "binary_url": "https://packages.termux.dev/apt/termux-main/pool/main/libf/libffi/libffi_3.8.3_aarch64.deb",
+      "binary_sha256": "b02d4d1ce52c70c621f2c550d4b79b465b5ab4b89a0f29719657ccef946de73b",
+      "recipe_url": "https://github.com/termux/termux-packages/tree/3e60af37b0a19f8681552473f0c16f2d5531a9a3/packages/libffi",
+      "license": "MIT",
+      "texts": [
+        "libffi-LICENSE.txt"
+      ]
+    },
+    {
+      "package": "libicu",
+      "version": "79.1",
+      "files": [
+        "libicudata.so.79.1",
+        "libicui18n.so.79.1",
+        "libicuuc.so.79.1"
+      ],
+      "script_tree": null,
+      "binary_url": "https://packages.termux.dev/apt/termux-main/pool/main/libi/libicu/libicu_79.1_aarch64.deb",
+      "binary_sha256": "83c980a010e957738e3567127801d66a1b9bd7e404a4fda98788048ee57d606c",
+      "recipe_url": "https://github.com/termux/termux-packages/tree/3e60af37b0a19f8681552473f0c16f2d5531a9a3/packages/libicu",
+      "license": "Unicode-3.0 及附属声明",
+      "texts": [
+        "libicu-LICENSE.txt"
+      ]
+    },
+    {
+      "package": "liblzma",
+      "version": "5.8.5",
+      "files": [
+        "liblzma.so.5.8.5"
+      ],
+      "script_tree": null,
+      "binary_url": "https://packages.termux.dev/apt/termux-main/pool/main/libl/liblzma/liblzma_5.8.5_aarch64.deb",
+      "binary_sha256": "941f2d822b81dd649ff921d14c024f7823ae55d9ddb085292634a9eb430b0de7",
+      "recipe_url": "https://github.com/termux/termux-packages/tree/3e60af37b0a19f8681552473f0c16f2d5531a9a3/packages/liblzma",
+      "license": "库为 0BSD，附配方许可",
+      "texts": [
+        "liblzma-LICENSE.txt"
+      ]
+    },
+    {
+      "package": "libsqlite",
+      "version": "3.55.0",
+      "files": [
+        "libsqlite3.so.3.55.0"
+      ],
+      "script_tree": null,
+      "binary_url": "https://packages.termux.dev/apt/termux-main/pool/main/libs/libsqlite/libsqlite_3.55.0_aarch64.deb",
+      "binary_sha256": "0c8374c392f60b43eb61437dae1b30d1a45807960a6b80f356a398b6b722ea3a",
+      "recipe_url": "https://github.com/termux/termux-packages/tree/3e60af37b0a19f8681552473f0c16f2d5531a9a3/packages/libsqlite",
+      "license": "Public Domain",
+      "texts": [
+        "SQLite-Public-Domain.txt"
+      ]
+    },
+    {
+      "package": "ncurses",
+      "version": "6.6.20260307+really6.5.20250830",
+      "files": [
+        "libncursesw.so.6.5"
+      ],
+      "script_tree": null,
+      "binary_url": "https://packages.termux.dev/apt/termux-main/pool/main/n/ncurses/ncurses_6.6.20260307+really6.5.20250830_aarch64.deb",
+      "binary_sha256": "f44bbfdc3d42ec0217bffa978309390e59cea5a48a9a83226d4a496c42ad0b99",
+      "recipe_url": "https://github.com/termux/termux-packages/tree/3e60af37b0a19f8681552473f0c16f2d5531a9a3/packages/ncurses",
+      "license": "MIT",
+      "texts": [
+        "ncurses-LICENSE.txt"
+      ]
+    },
+    {
+      "package": "ncurses-ui-libs",
+      "version": "6.6.20260307+really6.5.20250830",
+      "files": [
+        "libpanelw.so.6.5"
+      ],
+      "script_tree": null,
+      "binary_url": "https://packages.termux.dev/apt/termux-main/pool/main/n/ncurses-ui-libs/ncurses-ui-libs_6.6.20260307+really6.5.20250830_aarch64.deb",
+      "binary_sha256": "7393f369009be189b3d4ec1f9b16ebd57621d6a1b22949ae07685573950d1f37",
+      "recipe_url": "https://github.com/termux/termux-packages/tree/3e60af37b0a19f8681552473f0c16f2d5531a9a3/packages/ncurses",
+      "license": "MIT",
+      "texts": [
+        "ncurses-LICENSE.txt"
+      ]
+    },
+    {
+      "package": "nodejs-lts",
+      "version": "24.24.0-1",
+      "files": [
+        "node"
+      ],
+      "script_tree": null,
+      "binary_url": "https://packages.termux.dev/apt/termux-main/pool/main/n/nodejs-lts/nodejs-lts_24.24.0-1_aarch64.deb",
+      "binary_sha256": "b7c171b8f490714933be33d522877fd933c49383e75646bb362019b2154a8678",
+      "recipe_url": "https://github.com/termux/termux-packages/tree/3e60af37b0a19f8681552473f0c16f2d5531a9a3/packages/nodejs-lts",
+      "license": "MIT 及所含组件",
+      "texts": [
+        "nodejs-lts-LICENSE.txt"
+      ]
+    },
+    {
+      "package": "npm",
+      "version": "12.2.3",
+      "files": [],
+      "script_tree": "npm",
+      "binary_url": "https://packages.termux.dev/apt/termux-main/pool/main/n/npm/npm_12.2.3_all.deb",
+      "binary_sha256": "b867b6d931c1e6e44e3d038332dd85a0cb7b181690bc82b7f63b5f91e2b95e17",
+      "recipe_url": "https://github.com/termux/termux-packages/tree/3e60af37b0a19f8681552473f0c16f2d5531a9a3/packages/npm",
+      "license": "Artistic-License-2.0",
+      "texts": [
+        "npm-LICENSE.txt",
+        "npm-bundled.txt"
+      ]
+    },
+    {
+      "package": "python",
+      "version": "3.14.11",
+      "files": [
+        "_asyncio.cpython-314-aarch64-linux-android.so",
+        "_bisect.cpython-314-aarch64-linux-android.so",
+        "_blake2.cpython-314-aarch64-linux-android.so",
+        "_bz2.cpython-314-aarch64-linux-android.so",
+        "_codecs_cn.cpython-314-aarch64-linux-android.so",
+        "_codecs_hk.cpython-314-aarch64-linux-android.so",
+        "_codecs_iso2022.cpython-314-aarch64-linux-android.so",
+        "_codecs_jp.cpython-314-aarch64-linux-android.so",
+        "_codecs_kr.cpython-314-aarch64-linux-android.so",
+        "_codecs_tw.cpython-314-aarch64-linux-android.so",
+        "_csv.cpython-314-aarch64-linux-android.so",
+        "_ctypes.cpython-314-aarch64-linux-android.so",
+        "_curses.cpython-314-aarch64-linux-android.so",
+        "_curses_panel.cpython-314-aarch64-linux-android.so",
+        "_dbm.cpython-314-aarch64-linux-android.so",
+        "_decimal.cpython-314-aarch64-linux-android.so",
+        "_elementtree.cpython-314-aarch64-linux-android.so",
+        "_gdbm.cpython-314-aarch64-linux-android.so",
+        "_hashlib.cpython-314-aarch64-linux-android.so",
+        "_heapq.cpython-314-aarch64-linux-android.so",
+        "_hmac.cpython-314-aarch64-linux-android.so",
+        "_interpchannels.cpython-314-aarch64-linux-android.so",
+        "_interpqueues.cpython-314-aarch64-linux-android.so",
+        "_interpreters.cpython-314-aarch64-linux-android.so",
+        "_json.cpython-314-aarch64-linux-android.so",
+        "_lsprof.cpython-314-aarch64-linux-android.so",
+        "_lzma.cpython-314-aarch64-linux-android.so",
+        "_md5.cpython-314-aarch64-linux-android.so",
+        "_multibytecodec.cpython-314-aarch64-linux-android.so",
+        "_multiprocessing.cpython-314-aarch64-linux-android.so",
+        "_pickle.cpython-314-aarch64-linux-android.so",
+        "_posixshmem.cpython-314-aarch64-linux-android.so",
+        "_posixsubprocess.cpython-314-aarch64-linux-android.so",
+        "_queue.cpython-314-aarch64-linux-android.so",
+        "_random.cpython-314-aarch64-linux-android.so",
+        "_remote_debugging.cpython-314-aarch64-linux-android.so",
+        "_sha1.cpython-314-aarch64-linux-android.so",
+        "_sha2.cpython-314-aarch64-linux-android.so",
+        "_sha3.cpython-314-aarch64-linux-android.so",
+        "_socket.cpython-314-aarch64-linux-android.so",
+        "_sqlite3.cpython-314-aarch64-linux-android.so",
+        "_ssl.cpython-314-aarch64-linux-android.so",
+        "_statistics.cpython-314-aarch64-linux-android.so",
+        "_struct.cpython-314-aarch64-linux-android.so",
+        "_zoneinfo.cpython-314-aarch64-linux-android.so",
+        "_zstd.cpython-314-aarch64-linux-android.so",
+        "array.cpython-314-aarch64-linux-android.so",
+        "binascii.cpython-314-aarch64-linux-android.so",
+        "cmath.cpython-314-aarch64-linux-android.so",
+        "fcntl.cpython-314-aarch64-linux-android.so",
+        "grp.cpython-314-aarch64-linux-android.so",
+        "libpython3.14.so",
+        "math.cpython-314-aarch64-linux-android.so",
+        "mmap.cpython-314-aarch64-linux-android.so",
+        "pyexpat.cpython-314-aarch64-linux-android.so",
+        "python3.14",
+        "readline.cpython-314-aarch64-linux-android.so",
+        "resource.cpython-314-aarch64-linux-android.so",
+        "select.cpython-314-aarch64-linux-android.so",
+        "syslog.cpython-314-aarch64-linux-android.so",
+        "termios.cpython-314-aarch64-linux-android.so",
+        "unicodedata.cpython-314-aarch64-linux-android.so",
+        "zlib.cpython-314-aarch64-linux-android.so"
+      ],
+      "script_tree": "python",
+      "binary_url": "https://packages.termux.dev/apt/termux-main/pool/main/p/python/python_3.14.11_aarch64.deb",
+      "binary_sha256": "d04ae745668ec828ac98aa2761111dc98e3cb7d879a4d1cb13ef0d80022dc1a4",
+      "recipe_url": "https://github.com/termux/termux-packages/tree/3e60af37b0a19f8681552473f0c16f2d5531a9a3/packages/python",
+      "license": "PSF 及附属声明",
+      "texts": [
+        "python-LICENSE.txt"
+      ]
+    },
+    {
+      "package": "python-pip",
+      "version": "26.3.1",
+      "files": [],
+      "script_tree": "pip",
+      "binary_url": "https://packages.termux.dev/apt/termux-main/pool/main/p/python-pip/python-pip_26.3.1_all.deb",
+      "binary_sha256": "40eeca91859b0ebf3ba7d578f1c78fb8439d03d0238eeeb3b9a7a98c672c3a46",
+      "recipe_url": "https://github.com/termux/termux-packages/tree/3e60af37b0a19f8681552473f0c16f2d5531a9a3/packages/python-pip",
+      "license": "MIT",
+      "texts": [
+        "python-pip-LICENSE.txt",
+        "python-pip-bundled.txt"
+      ]
+    },
+    {
+      "package": "readline",
+      "version": "8.3.6",
+      "files": [
+        "libreadline.so.8.3"
+      ],
+      "script_tree": null,
+      "binary_url": "https://packages.termux.dev/apt/termux-main/pool/main/r/readline/readline_8.3.6_aarch64.deb",
+      "binary_sha256": "616cc73009bc0223f61caed8dd09455714455aa5ea5e180126e2f69c4c775136",
+      "recipe_url": "https://github.com/termux/termux-packages/tree/3e60af37b0a19f8681552473f0c16f2d5531a9a3/packages/readline",
+      "license": "GPL-3.0",
+      "texts": [
+        "GPL-3.0.txt"
+      ]
+    }
+  ]
+}
