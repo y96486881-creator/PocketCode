@@ -1,0 +1,8 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="dev.spike.pcprobe100">
+<uses-sdk android:minSdkVersion="26" android:targetSdkVersion="36"/>
+<uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES"/>
+<queries><intent><action android:name="android.intent.action.VIEW"/><data android:mimeType="application/vnd.android.package-archive"/></intent></queries>
+<application android:label="PocketCode 100 安装自检" android:allowBackup="false">
+<activity android:name="dev.spike.codex.DeviceProbe" android:exported="true"/>
+<provider android:name="dev.spike.codex.ApkInstallProvider" android:authorities="dev.spike.pcprobe100.install" android:exported="false" android:grantUriPermissions="true"/>
+</application></manifest>

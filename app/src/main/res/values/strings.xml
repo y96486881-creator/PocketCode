@@ -1,0 +1,740 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" formatted="false">"PocketCode"</string>
+    <string name="scope_read" formatted="false">"只读文件"</string>
+    <string name="scope_write" formatted="false">"允许修改项目"</string>
+    <string name="scope_full" formatted="false">"完全访问"</string>
+    <string name="approval_request" formatted="false">"必要时询问"</string>
+    <string name="approval_untrusted" formatted="false">"陌生命令先问"</string>
+    <string name="approval_never" formatted="false">"从不询问"</string>
+    <string name="close_action">"关闭"</string>
+    <string name="effort_default" translatable="false">"default"</string>
+    <string name="effort_none" translatable="false">"none"</string>
+    <string name="effort_minimal" translatable="false">"minimal"</string>
+    <string name="effort_low" translatable="false">"low"</string>
+    <string name="effort_medium" translatable="false">"medium"</string>
+    <string name="effort_high" translatable="false">"high"</string>
+    <string name="effort_xhigh" translatable="false">"xhigh"</string>
+    <string name="effort_ultra" translatable="false">"ultra"</string>
+    <string name="effort_persistent" translatable="false">"persistent"</string>
+    <string name="effort_max" translatable="false">"max"</string>
+    <string name="custom_option" formatted="false">"自定义"</string>
+    <string name="group_connect" formatted="false">"连接与模型"</string>
+    <string name="group_tools" formatted="false">"能力与工具"</string>
+    <string name="group_usage" formatted="false">"上下文与费用"</string>
+    <string name="group_secure" formatted="false">"权限与安全"</string>
+    <string name="group_appearance" formatted="false">"外观与工作区"</string>
+    <string name="settings_title" formatted="false">"设置"</string>
+    <string name="getting_started" formatted="false">"新手 30 秒上手说明"</string>
+    <string name="appearance_title" formatted="false">"主题与配色"</string>
+    <string name="workspace_title" formatted="false">"项目存放位置"</string>
+    <string name="public_action" formatted="false">"公共下载目录（兼容模式，Git 较慢）"</string>
+    <string name="private_action" formatted="false">"内部原生（推荐，速度快，支持软链接）"</string>
+    <string name="legacy_action" formatted="false">"打开旧版私有项目"</string>
+    <string name="attach_action" formatted="false">"找回重装前的项目"</string>
+    <string name="permission_action" formatted="false">"开启所有文件访问权限"</string>
+    <string name="system_mode" formatted="false">"跟随系统"</string>
+    <string name="dark_mode" formatted="false">"夜间"</string>
+    <string name="light_mode" formatted="false">"日间"</string>
+    <string name="custom_mode" formatted="false">"导入本地皮肤"</string>
+    <string name="scope_label" formatted="false">"可修改哪些文件"</string>
+    <string name="approval_label" formatted="false">"什么时候问我"</string>
+    <string name="effort_label" formatted="false">"思考深度"</string>
+    <string name="api_label" formatted="false">"服务商地址"</string>
+    <string name="secret_label" formatted="false">"访问密钥"</string>
+    <string name="web_label" formatted="false">"实时搜索"</string>
+    <string name="image_label" formatted="false">"目标工具与同模型审查"</string>
+    <string name="attach_label" formatted="false">"选图片或导入文件"</string>
+    <string name="send" formatted="false">"发送"</string>
+    <string name="cancel" formatted="false">"取消"</string>
+    <string name="save" formatted="false">"保存"</string>
+    <string name="cmd_plan_hint" formatted="false">"切到只读规划模式，只分析不改文件"</string>
+    <string name="cmd_build" formatted="false">"修改项目"</string>
+    <string name="cmd_build_hint" formatted="false">"切到工作区可写模式，允许改代码和执行"</string>
+    <string name="cmd_model" formatted="false">"切换模型"</string>
+    <string name="cmd_model_hint" formatted="false">"打开快速模型选择器"</string>
+    <string name="cmd_effort_hint" formatted="false">"切换推理思考档位"</string>
+    <string name="cmd_compact" formatted="false">"压缩上下文"</string>
+    <string name="cmd_compact_hint" formatted="false">"压缩当前会话历史以释放窗口"</string>
+    <string name="cmd_diff" formatted="false">"查看改动"</string>
+    <string name="cmd_diff_hint" formatted="false">"查看当前项目 Git 变更差异"</string>
+    <string name="cmd_undo" formatted="false">"回溯检查点"</string>
+    <string name="cmd_undo_hint" formatted="false">"查看自动检查点并一键回溯代码"</string>
+    <string name="cmd_files" formatted="false">"浏览文件"</string>
+    <string name="cmd_files_hint" formatted="false">"打开当前项目文件浏览器"</string>
+    <string name="cmd_init" formatted="false">"项目规则"</string>
+    <string name="cmd_init_hint" formatted="false">"实测后更新 AGENTS.md 环境区块，保留手写内容"</string>
+    <string name="cmd_new" formatted="false">"新建对话"</string>
+    <string name="cmd_new_hint" formatted="false">"在当前项目开启新会话"</string>
+    <string name="cmd_export" formatted="false">"导出对话"</string>
+    <string name="cmd_export_hint" formatted="false">"将当前会话导出为 Markdown"</string>
+    <string name="cmd_skill" formatted="false">"调用技能"</string>
+    <string name="cmd_skill_hint" formatted="false">"选择启用的 SKILL.md"</string>
+    <string name="main_01" formatted="false">"服务已退出，重新打开可恢复本地历史"</string>
+    <string name="history_button" formatted="false">"查看历史对话"</string>
+    <string name="assistant_subtitle" formatted="false">"本机编码助手"</string>
+    <string name="open_workspace" formatted="false">"打开工作区"</string>
+    <string name="new_chat" formatted="false">"新对话"</string>
+    <string name="jump_to_end" formatted="false">"回到底部 ↓"</string>
+    <string name="preparing_runtime" formatted="false">"正在准备…"</string>
+    <string name="show_changes" formatted="false">"看改动"</string>
+    <string name="compose_hint" formatted="false">"描述任务，或用 @ 引用文件"</string>
+    <string name="allow_changes" formatted="false">"修改"</string>
+    <string name="think_button" formatted="false">"思考"</string>
+    <string name="model_button" formatted="false">"模型"</string>
+    <string name="main_execute_slash_01" formatted="false">"需在交互模式下先发起对话"</string>
+    <string name="main_fork_dialog_01" formatted="false">"请先补全服务商密钥"</string>
+    <string name="main_fork_dialog_02" formatted="false">"从这轮回复分叉"</string>
+    <string name="main_fork_dialog_03" formatted="false">"保留父对话，从该回复所在完整回合结束处建立分支。分支共用项目文件。"</string>
+    <string name="main_fork_dialog_04" formatted="false">"\n此回合没有可核对的影子检查点，只能分叉对话。"</string>
+    <string name="main_fork_dialog_05" formatted="false">"仅分叉对话"</string>
+    <string name="main_fork_dialog_06" formatted="false">"同时回溯"</string>
+    <string name="main_fork_dialog_07" formatted="false">"回溯到该回合后的检查点？"</string>
+    <string name="main_fork_dialog_08" formatted="false">"所有分支共用的工作树都会改变，之后新增的文件可能移除。将先建立备份，检查点过期时停止。"</string>
+    <string name="main_fork_dialog_09" formatted="false">"只读适合先看方案，修改项目可写文件，完全访问可能读写应用能触及的所有目录。权限本身不计费。"</string>
+    <string name="main_fork_dialog_10" formatted="false">"询问时需要你确认命令，审批本身不计费。单次命令行不支持逐项审批，必须选从不询问。"</string>
+    <string name="main_fork_dialog_11" formatted="false">"安全规划"</string>
+    <string name="main_fork_dialog_12" formatted="false">"标准协作"</string>
+    <string name="main_fork_dialog_13" formatted="false">"全自动信任"</string>
+    <string name="main_fork_dialog_14" formatted="false">"这些选项由本机引擎执行，无法提供独立的系统级隔离。完全访问仅用于可信项目。"</string>
+    <string name="main_trust_01" formatted="false">"完全访问且从不询问，允许命令读写应用可访问的文件和使用网络，无需逐项批准。若已开启 Root 转接，外部命令还可能以 Root 运行。仅在可信项目中使用。"</string>
+    <string name="main_trust_02" formatted="false">"以后切换不再提醒（可在偏好设置恢复）"</string>
+    <string name="main_trust_03" formatted="false">"完全访问且无审批？"</string>
+    <string name="main_trust_04" formatted="false">"确认启用"</string>
+    <string name="main_permission_dialog_01" formatted="false">"优先使用会话设置，其次为项目、全局、服务商。保存默认权限会清除此会话覆盖。恢复默认只清除所选层级。"</string>
+    <string name="main_permission_dialog_02" formatted="false">"会话权限"</string>
+    <string name="main_permission_dialog_03" formatted="false">"恢复默认"</string>
+    <string name="main_permission_dialog_04" formatted="false">"应用"</string>
+    <string name="main_preferences_01" formatted="false">"显示等待时间和回复速度"</string>
+    <string name="main_preferences_02" formatted="false">"只在本机统计"</string>
+    <string name="main_preferences_03" formatted="false">"最高权限每次都询问"</string>
+    <string name="main_preferences_04" formatted="false">"关闭需在授权时确认"</string>
+    <string name="main_preferences_05" formatted="false">"界面与确认偏好"</string>
+    <string name="main_preferences_06" formatted="false">"请在首次风险确认时勾选不再提醒"</string>
+    <string name="main_paste_buttons_01" formatted="false">"粘贴密钥"</string>
+    <string name="main_paste_buttons_03" formatted="false">"请先复制纯文本"</string>
+    <string name="main_paste_buttons_04" formatted="false">"本次无法读取剪贴板"</string>
+    <string name="main_pick_image_01" formatted="false">"单轮最多附加 4 张图片"</string>
+    <string name="main_pick_image_02" formatted="false">"系统未提供图片选择器"</string>
+    <string name="main_render_image_bar_01" formatted="false">"图"</string>
+    <string name="main_fmt_tok_01" formatted="false">"未报告"</string>
+    <string name="main_show_context_sheet_01" formatted="false">"【本轮任务消耗】\n"</string>
+    <string name="main_show_context_sheet_02" formatted="false">"本轮输入用量："</string>
+    <string name="main_show_context_sheet_03" formatted="false">"本轮缓存命中："</string>
+    <string name="main_show_context_sheet_04" formatted="false">"本轮输出用量："</string>
+    <string name="main_show_context_sheet_05" formatted="false">"其中推理用量："</string>
+    <string name="main_show_context_sheet_06" formatted="false">"本轮总计用量："</string>
+    <string name="main_show_context_sheet_07" formatted="false">"【本会话累计消耗】\n"</string>
+    <string name="main_show_context_sheet_08" formatted="false">"总输入用量："</string>
+    <string name="main_show_context_sheet_09" formatted="false">"总缓存命中："</string>
+    <string name="main_show_context_sheet_10" formatted="false">"总输出用量："</string>
+    <string name="main_show_context_sheet_11" formatted="false">"累计总用量："</string>
+    <string name="main_show_context_sheet_12" formatted="false">"【最近一次请求与窗口】\n"</string>
+    <string name="main_show_context_sheet_13" formatted="false">"当前输入用量："</string>
+    <string name="main_show_context_sheet_14" formatted="false">"原生报告有效窗口："</string>
+    <string name="main_show_context_sheet_15" formatted="false">"窗口占用："</string>
+    <string name="main_show_context_sheet_16" formatted="false">"本次缓存命中："</string>
+    <string name="main_show_context_sheet_17" formatted="false">"本次输出用量："</string>
+    <string name="main_show_context_sheet_18" formatted="false">"（含推理 "</string>
+    <string name="main_show_context_sheet_19" formatted="false">"期望窗口："</string>
+    <string name="main_show_context_sheet_20" formatted="false">"原生默认"</string>
+    <string name="main_show_context_sheet_21" formatted="false">" · 压缩阈值："</string>
+    <string name="main_show_context_sheet_22" formatted="false">"\n本会话已压缩："</string>
+    <string name="main_show_context_sheet_23" formatted="false">" 次"</string>
+    <string name="main_show_context_sheet_24" formatted="false">"\n\n【本轮运行摘要】\n工具调用："</string>
+    <string name="main_show_context_sheet_25" formatted="false">" 次 · 重连提示："</string>
+    <string name="main_show_context_sheet_26" formatted="false">"\n最近重连原因："</string>
+    <string name="main_show_context_sheet_27" formatted="false">"用量与指标"</string>
+    <string name="main_show_context_sheet_28" formatted="false">"精简对话（可能计费）"</string>
+    <string name="main_open_checkpoints_01" formatted="false">"当前项目暂无自动检查点（允许修改时发任务前会自动保存）"</string>
+    <string name="main_open_checkpoints_02" formatted="false">"自动检查点 · 点击一键回溯"</string>
+    <string name="main_open_checkpoints_03" formatted="false">"回溯代码到此检查点？"</string>
+    <string name="main_open_checkpoints_04" formatted="false">"将把当前项目工作区恢复到：\n"</string>
+    <string name="main_open_checkpoints_05" formatted="false">"\n\n不会改写 Git 提交历史（HEAD 保持不变）。"</string>
+    <string name="main_export_current_session_01" formatted="false">"当前会话为空，暂无可导出内容"</string>
+    <string name="main_export_current_session_02" formatted="false">"导出 Markdown · "</string>
+    <string name="main_copy_text_01" formatted="false">"内容中含疑似密钥，已取消复制"</string>
+    <string name="main_build_drawer_01" formatted="false">"还没连接服务商"</string>
+    <string name="main_build_drawer_02" formatted="false">"连接后可按服务商筛选"</string>
+    <string name="main_build_drawer_03" formatted="false">"按服务商筛选"</string>
+    <string name="main_build_drawer_04" formatted="false">"管理服务商"</string>
+    <string name="main_build_drawer_05" formatted="false">"＋  新建对话"</string>
+    <string name="main_build_drawer_06" formatted="false">"工具与导出"</string>
+    <string name="main_build_drawer_07" formatted="false">"搜索标题、项目或对话正文"</string>
+    <string name="main_build_drawer_08" formatted="false">"全部项目"</string>
+    <string name="main_build_drawer_09" formatted="false">"当前项目"</string>
+    <string name="main_update_drawer_filter_style_01" formatted="false">"当前: "</string>
+    <string name="main_update_drawer_header_01" formatted="false">"请先添加服务商"</string>
+    <string name="main_update_drawer_header_02" formatted="false">"当前账号 · "</string>
+    <string name="main_update_drawer_header_03" formatted="false">"其他账号 · "</string>
+    <string name="main_pick_drawer_workspace_01" formatted="false">"  ·  当前使用"</string>
+    <string name="main_pick_drawer_workspace_02" formatted="false">"查看谁的对话"</string>
+    <string name="main_refresh_drawer_list_01" formatted="false">"还没有对话记录"</string>
+    <string name="main_refresh_drawer_list_02" formatted="false">"没有找到匹配的对话"</string>
+    <string name="main_session_menu_01" formatted="false">"重命名对话"</string>
+    <string name="main_session_menu_02" formatted="false">"取消置顶"</string>
+    <string name="main_session_menu_03" formatted="false">"置顶对话"</string>
+    <string name="main_session_menu_04" formatted="false">"导出对话文档"</string>
+    <string name="main_session_menu_05" formatted="false">"无法导出该会话"</string>
+    <string name="main_session_menu_06" formatted="false">"删除对话…"</string>
+    <string name="main_session_menu_07" formatted="false">"当前对话正在运行中，请先停止后再删除"</string>
+    <string name="main_session_menu_08" formatted="false">"确认删除对话？"</string>
+    <string name="main_session_menu_09" formatted="false">"将永久删除「"</string>
+    <string name="main_session_menu_10" formatted="false">"」的本地历史记录，无法恢复。"</string>
+    <string name="main_session_menu_11" formatted="false">"当前对话正在运行中"</string>
+    <string name="main_rename_session_dialog_01" formatted="false">"新标题"</string>
+    <string name="main_rename_session_dialog_02" formatted="false">"输入会话标题"</string>
+    <string name="main_rename_session_dialog_03" formatted="false">"标题不能为空"</string>
+    <string name="main_open_model_picker_01" formatted="false">"尚未拉取模型目录，可点刷新或手动输入"</string>
+    <string name="main_open_model_picker_02" formatted="false">"已缓存 "</string>
+    <string name="main_open_model_picker_03" formatted="false">" 个模型 · 点击模型立即切换"</string>
+    <string name="main_open_model_picker_04" formatted="false">"刷新模型列表"</string>
+    <string name="main_open_model_picker_05" formatted="false">"切换服务商"</string>
+    <string name="main_open_model_picker_06" formatted="false">"搜索模型名…"</string>
+    <string name="main_open_model_picker_07" formatted="false">"显示全部模型（含音频、绘图、嵌入等非对话模型）"</string>
+    <string name="main_open_model_picker_08" formatted="false">"手动输入模型名…"</string>
+    <string name="main_open_model_picker_09" formatted="false">"使用"</string>
+    <string name="main_open_model_picker_10" formatted="false">"快速切换模型"</string>
+    <string name="main_open_model_picker_11" formatted="false">"没有匹配的模型，可勾选「显示全部模型」或手动输入"</string>
+    <string name="main_open_model_picker_12" formatted="false">"已切换模型: "</string>
+    <string name="main_open_model_picker_13" formatted="false">"仅显示前 "</string>
+    <string name="main_open_model_picker_14" formatted="false">" 项，请输入关键词缩小范围（共 "</string>
+    <string name="main_open_model_picker_15" formatted="false">" 项）"</string>
+    <string name="main_open_model_picker_16" formatted="false">"正在直连 查询模型列表…"</string>
+    <string name="main_open_model_picker_17" formatted="false">"已连通 · "</string>
+    <string name="main_open_model_picker_18" formatted="false">" 个对话模型（共 "</string>
+    <string name="main_open_model_picker_19" formatted="false">" 个）"</string>
+    <string name="main_open_model_picker_20" formatted="false">"请输入模型名"</string>
+    <string name="main_provider_manager_01" formatted="false">"点账号切换服务商，点右侧按钮编辑"</string>
+    <string name="main_provider_manager_02" formatted="false">"添加服务商"</string>
+    <string name="main_provider_manager_03" formatted="false">"服务商与账号"</string>
+    <string name="main_provider_manager_04" formatted="false">"还没有保存的账号，点「添加服务商」开始。"</string>
+    <string name="main_provider_manager_05" formatted="false">"  [当前]"</string>
+    <string name="main_provider_manager_06" formatted="false">"密钥就绪"</string>
+    <string name="main_provider_manager_07" formatted="false">"⚠ 未保存密钥"</string>
+    <string name="main_provider_manager_08" formatted="false">"  ·  可选 "</string>
+    <string name="main_provider_manager_09" formatted="false">" 个模型"</string>
+    <string name="main_provider_manager_10" formatted="false">"项目目录 · "</string>
+    <string name="main_provider_manager_11" formatted="false">"已切换至 "</string>
+    <string name="main_provider_item_menu_01" formatted="false">"编辑服务商设置"</string>
+    <string name="main_provider_item_menu_02" formatted="false">"测速并拉取可用模型"</string>
+    <string name="main_provider_item_menu_03" formatted="false">"正在测速并拉取 "</string>
+    <string name="main_provider_item_menu_04" formatted="false">" 的模型列表…"</string>
+    <string name="main_provider_item_menu_05" formatted="false">" 已连通 · "</string>
+    <string name="main_provider_item_menu_06" formatted="false">" 拉取失败: "</string>
+    <string name="main_provider_item_menu_07" formatted="false">"置顶服务商"</string>
+    <string name="main_provider_item_menu_08" formatted="false">"复制为新配置"</string>
+    <string name="main_provider_item_menu_09" formatted="false">"删除服务商并清除密钥…"</string>
+    <string name="main_provider_item_menu_10" formatted="false">"删除服务商「"</string>
+    <string name="main_provider_item_menu_11" formatted="false">"将移除此服务商配置并立即清除其 Android Keystore 加密密钥（本地历史文件不会影响其他服务商）。"</string>
+    <string name="main_free_01" formatted="false">"任务正在使用当前引擎，结束后可切换连接"</string>
+    <string name="main_send_01" formatted="false">"输入任务后发送"</string>
+    <string name="main_send_02" formatted="false">"在手机上运行 Codex？"</string>
+    <string name="main_send_03" formatted="false">"发送后，服务商可收到项目内容。命令可能读写项目外文件，请仅使用可信项目。"</string>
+    <string name="main_render_01" formatted="false">"先连接服务商"</string>
+    <string name="main_render_02" formatted="false">"持续交互"</string>
+    <string name="main_render_03" formatted="false">"单次命令行"</string>
+    <string name="main_render_04" formatted="false">" · 会话"</string>
+    <string name="main_render_05" formatted="false">"失败"</string>
+    <string name="main_render_06" formatted="false">"拒绝"</string>
+    <string name="main_render_07" formatted="false">"已用 "</string>
+    <string name="main_render_08" formatted="false">"复用 "</string>
+    <string name="main_render_09" formatted="false">"共 "</string>
+    <string name="main_render_10" formatted="false">"完全"</string>
+    <string name="main_render_11" formatted="false">"只读"</string>
+    <string name="main_render_12" formatted="false">"连接服务商"</string>
+    <string name="main_render_13" formatted="false">"停止"</string>
+    <string name="main_welcome_01" formatted="false">"填写连接信息后即可开始对话"</string>
+    <string name="main_welcome_02" formatted="false">"完整设置"</string>
+    <string name="main_welcome_03" formatted="false">"本机引擎检查"</string>
+    <string name="main_welcome_04" formatted="false">"从下面选个任务，或直接输入想法"</string>
+    <string name="main_welcome_05" formatted="false">"找出示例里的错误"</string>
+    <string name="main_welcome_06" formatted="false">"修复示例里的错误"</string>
+    <string name="main_welcome_07" formatted="false">"读一下 greet.sh 和 test.sh，解释为什么有一条测试会失败，先不要修改文件。"</string>
+    <string name="main_welcome_08" formatted="false">"运行 sh test.sh，修复 greet.sh 中的默认问候，再跑一次测试并汇报结果。"</string>
+    <string name="main_welcome_09" formatted="false">"阅读项目结构"</string>
+    <string name="main_welcome_10" formatted="false">"请介绍这个项目，说明如何运行和测试，先别修改。"</string>
+    <string name="main_welcome_11" formatted="false">"检查最近的改动"</string>
+    <string name="main_welcome_12" formatted="false">"请检查最近的改动，指出问题并建议如何测试。"</string>
+    <string name="main_welcome_13" formatted="false">"＋ 导入 ZIP"</string>
+    <string name="main_welcome_14" formatted="false">"浏览项目文件"</string>
+    <string name="main_build_onboarding_card_01" formatted="false">"服务商地址"</string>
+    <string name="main_build_onboarding_card_02" formatted="false">"输入完整的服务商网址"</string>
+    <string name="main_build_onboarding_card_03" formatted="false">"访问密钥（API Key）"</string>
+    <string name="main_build_onboarding_card_04" formatted="false">"输入访问密钥"</string>
+    <string name="main_build_onboarding_card_05" formatted="false">"密钥在本机加密保存，仅向所填地址查询模型。"</string>
+    <string name="main_build_onboarding_card_06" formatted="false">"3. 拉取可用模型 / 测速"</string>
+    <string name="main_build_onboarding_card_07" formatted="false">"模型名"</string>
+    <string name="main_build_onboarding_card_08" formatted="false">"拉取后自动填入，或手动输入模型名"</string>
+    <string name="main_build_onboarding_card_09" formatted="false">"请先填入服务商地址和密钥"</string>
+    <string name="main_build_onboarding_card_10" formatted="false">"正在直连 测速…"</string>
+    <string name="main_build_onboarding_card_11" formatted="false">" ms · 发现 "</string>
+    <string name="main_build_onboarding_card_12" formatted="false">"选择模型"</string>
+    <string name="main_build_onboarding_card_13" formatted="false">"（可手动填写模型名继续）"</string>
+    <string name="main_build_onboarding_card_14" formatted="false">"连接并开始"</string>
+    <string name="main_build_onboarding_card_15" formatted="false">"请输入有效的访问密钥"</string>
+    <string name="main_build_onboarding_card_16" formatted="false">"可以发消息了"</string>
+    <string name="main_approval_01" formatted="false">"已答复，等待确认"</string>
+    <string name="main_approval_02" formatted="false">"文件修改请求"</string>
+    <string name="main_approval_03" formatted="false">"命令执行请求"</string>
+    <string name="main_approval_04" formatted="false">" 项"</string>
+    <string name="main_approval_05" formatted="false">" 个文件，点下方查看补丁"</string>
+    <string name="main_approval_06" formatted="false">"还没有收到可审查的文件内容"</string>
+    <string name="main_approval_07" formatted="false">"看改动内容"</string>
+    <string name="main_approval_08" formatted="false">"看操作详情"</string>
+    <string name="main_approval_09" formatted="false">"审批详情"</string>
+    <string name="main_approval_10" formatted="false">"已截断"</string>
+    <string name="main_approval_11" formatted="false">"允许一次"</string>
+    <string name="main_approval_12" formatted="false">"确认这次授权？"</string>
+    <string name="main_approval_13" formatted="false">"请先核对文件和改动内容。"</string>
+    <string name="direct_hint" formatted="false">"账号信息只保存在本机"</string>
+    <string name="provider_label" formatted="false">"服务商名称"</string>
+    <string name="provider_placeholder" formatted="false">"留空使用域名"</string>
+    <string name="provider_hint" formatted="false">"名称会用于公共文件夹，切勿填写密钥或私人信息，改名不会搬动文件。"</string>
+    <string name="bound_folder" formatted="false">"已绑定目录名  "</string>
+    <string name="keep_folder" formatted="false">"，改名后保持不变。"</string>
+    <string name="url_hint" formatted="false">"保留服务商指定的完整路径"</string>
+    <string name="secret_reuse" formatted="false">"留空则沿用已保存密钥"</string>
+    <string name="secret_private" formatted="false">"只在此设备加密保存"</string>
+    <string name="secret_hint" formatted="false">"换网址时请重新填写密钥"</string>
+    <string name="remember_label" formatted="false">"在本机加密保存密钥"</string>
+    <string name="remember_hint" formatted="false">"关闭后只在本次打开时有效"</string>
+    <string name="fetch_models" formatted="false">"拉取可用模型 / 测速"</string>
+    <string name="pick_model" formatted="false">"选已发现模型"</string>
+    <string name="fetch_hint" formatted="false">"仅请求模型列表并测量耗时，通常不计对话用量，拉取失败也可手填。"</string>
+    <string name="model_label" formatted="false">"模型名称"</string>
+    <string name="model_hint" formatted="false">"服务商提供的完整模型名"</string>
+    <string name="model_help" formatted="false">"使用上游提供的模型名，价格、识图能力和可用上下文由服务商决定。"</string>
+    <string name="route_label" formatted="false">"对话方式"</string>
+    <string name="route_interactive" formatted="false">"持续交互（推荐）"</string>
+    <string name="route_hint" formatted="false">"持续交互支持逐项审批和续聊，两种方式都用原生引擎直连，按实际用量计费。"</string>
+    <string name="discovery_label" formatted="false">"模型列表来源"</string>
+    <string name="discovery_direct" formatted="false">"使用填写的模型（推荐）"</string>
+    <string name="discovery_list" formatted="false">"查询同一服务商"</string>
+    <string name="discovery_auto" formatted="false">"由引擎自动决定"</string>
+    <string name="discovery_hint" formatted="false">"查询列表需要上游支持，通常不消耗对话用量，普通中转站可直接填写模型。"</string>
+    <string name="retry_label" formatted="false">"连接中断后"</string>
+    <string name="retry_stop" formatted="false">"立即返回"</string>
+    <string name="retry_once" formatted="false">"允许重连一次"</string>
+    <string name="retry_native" formatted="false">"由引擎决定"</string>
+    <string name="retry_hint" formatted="false">"网络不稳时可重连，重复请求可能计费，是否能续传取决于上游。"</string>
+    <string name="socket_label" formatted="false">"优先使用长连接"</string>
+    <string name="socket_hint" formatted="false">"长连接本身不增加用量，需服务商支持双向通信，普通中转站建议关闭。"</string>
+    <string name="engine_id" formatted="false">"引擎配置标识"</string>
+    <string name="engine_id_default" formatted="false">"留空用默认标识"</string>
+    <string name="engine_id_help" formatted="false">"供原生引擎区分配置，不计费，只有服务商明确要求时才修改。"</string>
+    <string name="engine_name" formatted="false">"引擎配置名称"</string>
+    <string name="engine_name_default" formatted="false">"留空用默认名称"</string>
+    <string name="engine_name_help" formatted="false">"用于引擎识别服务商，不额外计费，也不会更改项目文件夹。"</string>
+    <string name="attach_hint" formatted="false">"回形针可导入文件、ZIP 或发图识图，图片会计入用量，需模型支持图片输入。绘图请求不影响识图。"</string>
+    <string name="search_hint" formatted="false">"联网查最新信息，可能增加用量和搜索费用，需上游支持，普通中转站建议关闭。"</string>
+    <string name="generation_hint" formatted="false">"沿用旧版目标与审查配置。绘图单独管理。"</string>
+    <string name="effort_hint" formatted="false">"档位越高，耗时和额度消耗可能越多。"</string>
+    <string name="custom_depth" formatted="false">"自定义档位"</string>
+    <string name="depth_placeholder" formatted="false">"服务商指定的原始值"</string>
+    <string name="context_label" formatted="false">"期望上下文窗口"</string>
+    <string name="context_default" formatted="false">"留空由引擎决定"</string>
+    <string name="context_hint" formatted="false">"控制一次能读多少内容，填大不会扩大模型上限，实际发送越多通常越贵。"</string>
+    <string name="compress_label" formatted="false">"自动压缩阈值"</string>
+    <string name="compress_hint" formatted="false">"达到阈值后引擎会尝试总结旧消息，可能消耗用量，需上游支持，不能限制单次回复长度。"</string>
+    <string name="context_reported" formatted="false">"当前有效窗口  "</string>
+    <string name="create_provider" formatted="false">"新建服务商"</string>
+    <string name="edit_provider" formatted="false">"编辑服务商 · "</string>
+    <string name="apply_provider" formatted="false">"保存"</string>
+    <string name="main_edit_provider_at_57" formatted="false">"── 显示全部 "</string>
+    <string name="main_edit_provider_at_58" formatted="false">" 个模型（含非对话） ──"</string>
+    <string name="main_edit_provider_at_59" formatted="false">"全部模型 ("</string>
+    <string name="main_edit_provider_at_60" formatted="false">"请填写该地址对应的密钥"</string>
+    <string name="main_edit_provider_at_61" formatted="false">"请先填写服务商地址"</string>
+    <string name="main_edit_provider_at_62" formatted="false">"地址已更新，请重新输入对应密钥"</string>
+    <string name="main_edit_provider_at_63" formatted="false">"请输入该服务商对应的访问密钥"</string>
+    <string name="main_projects_01" formatted="false">"浏览当前项目文件"</string>
+    <string name="main_projects_02" formatted="false">"＋  新建项目 · 默认内部原生"</string>
+    <string name="main_projects_03" formatted="false">"导入 ZIP 副本"</string>
+    <string name="main_projects_04" formatted="false">"导出当前项目 ZIP"</string>
+    <string name="main_projects_05" formatted="false">"本机项目"</string>
+    <string name="main_request_name_01" formatted="false">"项目名称"</string>
+    <string name="main_request_name_02" formatted="false">"导入项目 "</string>
+    <string name="main_request_name_03" formatted="false">"中文、英文、数字、空格、下划线或短横线"</string>
+    <string name="main_request_name_04" formatted="false">"解压到新项目，原压缩包保持不变。敏感文件和依赖目录会跳过，导入后可查看记录。"</string>
+    <string name="main_request_name_05" formatted="false">"导入项目"</string>
+    <string name="main_request_name_06" formatted="false">"新建项目"</string>
+    <string name="main_request_name_07" formatted="false">"选择压缩包"</string>
+    <string name="main_request_name_08" formatted="false">"新建"</string>
+    <string name="main_request_name_09" formatted="false">"名称无效或已存在"</string>
+    <string name="main_request_name_10" formatted="false">"创建本机项目"</string>
+    <string name="main_request_name_11" formatted="false">"系统未提供文件选择器"</string>
+    <string name="main_export_zip_01" formatted="false">"导出本机副本？"</string>
+    <string name="main_export_zip_02" formatted="false">"请新建一个可读写的 ZIP 文件。将先在私有目录检查源码与未跟踪文件，再写入并回读核对。请先确认项目中没有私密内容。"</string>
+    <string name="main_on_activity_result_01" formatted="false">"请稍后重新选择文件"</string>
+    <string name="main_pick_effort_01" formatted="false">"思考深度 · 越高可能越费额度"</string>
+    <string name="main_skill_panel_01" formatted="false">"扫描技能元数据"</string>
+    <string name="main_skill_panel_02" formatted="false">"导入 SKILL.md · 当前项目"</string>
+    <string name="main_skill_panel_03" formatted="false">"导入 SKILL.md · 用户目录"</string>
+    <string name="main_skill_panel_04" formatted="false">"用原生 skills/list 核对"</string>
+    <string name="main_skill_panel_05" formatted="false">"技能库 · "</string>
+    <string name="main_skill_panel_06" formatted="false">"无法打开文件选择器"</string>
+    <string name="main_skill_panel_07" formatted="false">"请先设置服务商"</string>
+    <string name="main_skill_panel_08" formatted="false">"核对引擎技能目录？"</string>
+    <string name="main_skill_panel_09" formatted="false">"将按项目配置启动 Codex，可能初始化已启用的 MCP 服务。"</string>
+    <string name="main_skill_panel_10" formatted="false">"原生技能目录"</string>
+    <string name="main_skill_panel_11" formatted="false">"已启用"</string>
+    <string name="main_skill_panel_12" formatted="false">"已停用"</string>
+    <string name="main_skill_panel_13" formatted="false">"停用"</string>
+    <string name="main_skill_panel_14" formatted="false">"启用"</string>
+    <string name="main_skill_panel_15" formatted="false">"更新技能"</string>
+    <string name="main_skill_panel_16" formatted="false">"插入 /skill"</string>
+    <string name="main_import_skill_01" formatted="false">"导入可信技能？"</string>
+    <string name="main_import_skill_02" formatted="false">"将 SKILL.md 保存到"</string>
+    <string name="main_import_skill_03" formatted="false">"用户目录，跨项目可用"</string>
+    <string name="main_import_skill_04" formatted="false">"。同名文件不会覆盖。请仅导入已检查的内容。"</string>
+    <string name="main_import_skill_05" formatted="false">"导入技能"</string>
+    <string name="main_import_skill_06" formatted="false">"无法打开文件"</string>
+    <string name="main_import_skill_07" formatted="false">"技能中含有疑似密钥"</string>
+    <string name="main_registry_01" formatted="false">"＋ 添加 MCP 服务"</string>
+    <string name="main_registry_02" formatted="false">"＋ 注册已安装插件"</string>
+    <string name="main_registry_03" formatted="false">"刷新原生服务状态"</string>
+    <string name="main_registry_04" formatted="false">"编辑原始 TOML"</string>
+    <string name="main_registry_05" formatted="false">"插件 · "</string>
+    <string name="main_registry_06" formatted="false">"工具 · "</string>
+    <string name="main_registry_07" formatted="false">"已启用 · 未探测"</string>
+    <string name="main_registry_08" formatted="false">"未返回状态"</string>
+    <string name="main_registry_09" formatted="false">"扩展 · "</string>
+    <string name="main_registry_10" formatted="false">"刷新 MCP 状态？"</string>
+    <string name="main_registry_11" formatted="false">"Codex 将启动项目启用的命令或连接已配置的 URL。仅在信任服务配置时继续。"</string>
+    <string name="main_registry_12" formatted="false">"编辑"</string>
+    <string name="main_registry_13" formatted="false">"删除"</string>
+    <string name="main_registry_14" formatted="false">"移除 "</string>
+    <string name="main_registry_15" formatted="false">"将从当前项目移除该项及其子表。"</string>
+    <string name="main_save_registry_01" formatted="false">"保存失败，请检查配置"</string>
+    <string name="main_server_form_01" formatted="false">"插件名@市场"</string>
+    <string name="main_server_form_02" formatted="false">"服务名称"</string>
+    <string name="main_server_form_03" formatted="false">"自定义名称"</string>
+    <string name="main_server_form_04" formatted="false">"启用 · 下次任务生效"</string>
+    <string name="main_server_form_05" formatted="false">"仅启用可信来源。工具下次任务生效，可能联网或增加用量。"</string>
+    <string name="main_server_form_06" formatted="false">"命令（与 URL 二选一）"</string>
+    <string name="main_server_form_07" formatted="false">"可执行文件名或绝对路径"</string>
+    <string name="main_server_form_08" formatted="false">"远程 URL"</string>
+    <string name="main_server_form_09" formatted="false">"安全网址"</string>
+    <string name="main_server_form_10" formatted="false">"命令参数 · 每行一个"</string>
+    <string name="main_server_form_11" formatted="false">"每行一项"</string>
+    <string name="main_server_form_12" formatted="false">"命令环境变量 · 每行 NAME=value"</string>
+    <string name="main_server_form_13" formatted="false">"变量名与值用等号分隔"</string>
+    <string name="main_server_form_14" formatted="false">"项目配置以 TOML 保存，请勿输入密钥。启用命令可能执行本机代码，插件需要本机已安装。"</string>
+    <string name="main_server_form_15" formatted="false">"插件注册"</string>
+    <string name="main_server_form_16" formatted="false">"外部工具服务"</string>
+    <string name="main_server_form_17" formatted="false">"请检查环境变量格式与重名项"</string>
+    <string name="main_edit_project_mcp_01" formatted="false">"仅对当前项目 ["</string>
+    <string name="main_edit_project_mcp_02" formatted="false">"] 生效，自动合并进 config.toml。可用于挂载 [mcp_servers.*] 等扩展工具。"</string>
+    <string name="main_edit_project_mcp_03" formatted="false">"请填写工具服务配置，切勿写入密钥"</string>
+    <string name="main_edit_project_mcp_04" formatted="false">"项目 MCP / 扩展配置"</string>
+    <string name="main_init_agents_01" formatted="false">"允许已校验的 Termux 转接在直接访问失败时请求 su。仅在完全访问且系统允许时生效。SDK 使用私有样例进行构建验签。"</string>
+    <string name="main_init_agents_02" formatted="false">"本次仅使用免 Root 视图，不能据此判定任务模式不可用。"</string>
+    <string name="main_init_agents_03" formatted="false">"复核工具并刷新项目规则？"</string>
+    <string name="main_init_agents_04" formatted="false">"更新项目 AGENTS.md？"</string>
+    <string name="main_init_agents_05" formatted="false">"\n\n将更新「"</string>
+    <string name="main_init_agents_06" formatted="false">"」的受管区块，保留手写内容。不运行项目脚本。"</string>
+    <string name="main_init_agents_07" formatted="false">"环境区块已更新"</string>
+    <string name="main_edit_agents_md_01" formatted="false">"手动编辑 AGENTS.md ["</string>
+    <string name="main_edit_agents_md_02" formatted="false">"请先移除密钥"</string>
+    <string name="main_edit_agents_md_03" formatted="false">"已保存 AGENTS.md"</string>
+    <string name="main_edit_agents_md_04" formatted="false">"未保存，请检查文件是否改变或无效"</string>
+    <string name="main_edit_agents_md_05" formatted="false">"无法安全打开项目规则"</string>
+    <string name="main_options_01" formatted="false">"检查点与回溯"</string>
+    <string name="main_options_02" formatted="false">"导出对话为 Markdown"</string>
+    <string name="main_options_03" formatted="false">"项目工具"</string>
+    <string name="main_options_04" formatted="false">"诊断工具"</string>
+    <string name="main_options_05" formatted="false">"插件与 MCP 服务"</string>
+    <string name="main_options_06" formatted="false">"技能库 (/skill)"</string>
+    <string name="main_options_07" formatted="false">"更新 AGENTS.md 环境区块 (/init)"</string>
+    <string name="main_options_08" formatted="false">"手动编辑 AGENTS.md"</string>
+    <string name="main_toggle_root_01" formatted="false">"开启 Root 转接 Termux？"</string>
+    <string name="main_toggle_root_02" formatted="false">"后续任务通过转接执行的命令可能以 Root 身份运行。请只在可信项目中开启。受限沙箱与 NoNewPrivs 环境始终禁用转接。免费检查不请求 su。"</string>
+    <string name="main_show_diff_01" formatted="false">"暂无可显示的差异"</string>
+    <string name="main_show_diff_02" formatted="false">"逐文件查看改动"</string>
+    <string name="main_show_text_01" formatted="false">"分享"</string>
+    <string name="main_confirm_01" formatted="false">"确认"</string>
+    <string name="main_welcome_header_01" formatted="false">"今天想改点什么？"</string>
+    <string name="main_welcome_header_02" formatted="false">"连接你的服务商"</string>
+    <string name="main_welcome_header_03" formatted="false">"项目留在本机，随时可导出"</string>
+    <string name="main_welcome_header_04" formatted="false">"30 秒上手"</string>
+    <string name="main_welcome_header_05" formatted="false">"公共工作区"</string>
+    <string name="main_welcome_header_06" formatted="false">"私有工作区"</string>
+    <string name="main_welcome_header_07" formatted="false">"下载目录 / PocketCode / "</string>
+    <string name="timeline_on_scroll_01" formatted="false">"查看完整输出"</string>
+    <string name="timeline_on_scroll_02" formatted="false">"复制"</string>
+    <string name="timeline_on_scroll_03" formatted="false">"复制全文"</string>
+    <string name="timeline_on_scroll_04" formatted="false">"已复制"</string>
+    <string name="timeline_on_scroll_05" formatted="false">"重发"</string>
+    <string name="timeline_on_scroll_06" formatted="false">"从此处分叉"</string>
+    <string name="diagnose_open_01" formatted="false">"检查本机引擎（免费）"</string>
+    <string name="diagnose_open_02" formatted="false">"检查原生连接（隔离模式）…"</string>
+    <string name="diagnose_open_03" formatted="false">"查看 原生连接报告"</string>
+    <string name="diagnose_open_04" formatted="false">"运行记录（含耗时瀑布）"</string>
+    <string name="diagnose_open_05" formatted="false">"通用接口自检…"</string>
+    <string name="diagnose_open_06" formatted="false">"查看自检报告"</string>
+    <string name="diagnose_open_07" formatted="false">"复核工具并刷新项目规则"</string>
+    <string name="diagnose_open_08" formatted="false">"性能遥测 · 本机统计"</string>
+    <string name="diagnose_open_09" formatted="false">"暂无报告"</string>
+    <string name="diagnose_open_10" formatted="false">"原生连接报告"</string>
+    <string name="diagnose_open_11" formatted="false">"通用接口自检"</string>
+    <string name="diagnose_open_12" formatted="false">"运行记录"</string>
+    <string name="diagnose_open_13" formatted="false">"请先开启 Root 转接 Termux，再确认复核"</string>
+    <string name="diagnose_check_connection_01" formatted="false">"\n\n通过同一个 Codex CLI 的 app-server 入口发一条短句，可能计费。使用空的临时会话，不发送项目和历史，不启用工具、模型目录、WebSocket 或自动重试。最多等待 60 秒。\n\n结果只代表隔离检查。普通命令行对话请查看运行记录。"</string>
+    <string name="diagnose_check_connection_02" formatted="false">"检查原生连接？"</string>
+    <string name="diagnose_check_connection_03" formatted="false">"发送计费测试"</string>
+    <string name="diagnose_show_doctor_01" formatted="false">"本机检查 · 不访问服务商"</string>
+    <string name="diagnose_show_doctor_02" formatted="false">"本机检查"</string>
+    <string name="diagnose_show_doctor_03" formatted="false">"小项目测试"</string>
+    <string name="diagnose_show_doctor_04" formatted="false">"单独运行 "</string>
+    <string name="diagnose_show_doctor_05" formatted="false">"将执行项目「"</string>
+    <string name="diagnose_show_doctor_06" formatted="false">"」中的代码。脚本可修改文件、联网或调用系统命令。仅在信任项目时运行。"</string>
+    <string name="diagnose_probe_01" formatted="false">"将单独调用公开 Responses API。结果不能判断 Codex CLI 准入情况。每种传输每轮最多产生 2 次计费请求。"</string>
+    <string name="diagnose_probe_02" formatted="false">"传输"</string>
+    <string name="diagnose_probe_03" formatted="false">"单向流式传输"</string>
+    <string name="diagnose_probe_04" formatted="false">"双向长连接"</string>
+    <string name="diagnose_probe_05" formatted="false">"分别测试两者"</string>
+    <string name="diagnose_probe_06" formatted="false">"轮数"</string>
+    <string name="diagnose_probe_07" formatted="false">"1 轮"</string>
+    <string name="diagnose_probe_08" formatted="false">"10 轮"</string>
+    <string name="diagnose_probe_09" formatted="false">"开始计费测试"</string>
+    <string name="diagnose_telemetry_01" formatted="false">"性能遥测"</string>
+    <string name="diagnose_telemetry_02" formatted="false">"底栏选项"</string>
+    <string name="diagnose_telemetry_03" formatted="false">"逐轮数据"</string>
+    <string name="diagnose_telemetry_04" formatted="false">"本机统计 · JSON"</string>
+    <string name="markdown_render_markdown_blocks_01" formatted="false">"代码"</string>
+    <string name="markdown_render_markdown_blocks_02" formatted="false">"已复制代码"</string>
+    <string name="markdown_render_markdown_blocks_03" formatted="false">"▶ 在应用内预览  "</string>
+    <string name="preview_open_deliverable_target_01" formatted="false">"无法打开链接"</string>
+    <string name="preview_open_deliverable_target_02" formatted="false">"不支持的链接格式"</string>
+    <string name="preview_preview_project_file_01" formatted="false">"预览模式已拦截外部跳转"</string>
+    <string name="preview_preview_project_file_02" formatted="false">"预览 · "</string>
+    <string name="preview_preview_project_file_03" formatted="false">"查看源码"</string>
+    <string name="preview_preview_project_file_04" formatted="false">"引用到对话 (@)"</string>
+    <string name="preview_preview_project_file_05" formatted="false">"图片预览 · "</string>
+    <string name="preview_preview_project_file_06" formatted="false">"选择行号"</string>
+    <string name="preview_preview_project_file_07" formatted="false">"起始行"</string>
+    <string name="preview_preview_project_file_08" formatted="false">"结束行"</string>
+    <string name="preview_preview_project_file_09" formatted="false">" 行"</string>
+    <string name="preview_preview_project_file_10" formatted="false">"插入引用"</string>
+    <string name="preview_preview_project_file_11" formatted="false">"起止行必须在文件范围内"</string>
+    <string name="preview_preview_project_file_12" formatted="false">"未在当前项目中找到文件："</string>
+    <string name="preview_preview_project_file_13" formatted="false">"读取文件失败"</string>
+    <string name="files_01" formatted="false">"引用改动"</string>
+    <string name="files_02" formatted="false">"仅本应用可见"</string>
+    <string name="files_03" formatted="false">"搜索文件名或路径"</string>
+    <string name="files_04" formatted="false">"全部文件"</string>
+    <string name="files_05" formatted="false">"生成的成品"</string>
+    <string name="files_06" formatted="false">"可预览"</string>
+    <string name="files_07" formatted="false">"读取项目中…"</string>
+    <string name="files_08" formatted="false">"无法读取项目"</string>
+    <string name="files_filter_01" formatted="false">"暂无匹配文件"</string>
+    <string name="files_filter_02" formatted="false">"已达扫描上限 · "</string>
+    <string name="files_filter_03" formatted="false">"点按打开，长按引用到对话"</string>
+    <string name="connect_hint" formatted="false">"切换服务商、管理密钥、选择模型或检查连接。"</string>
+    <string name="edit_connection" formatted="false">"编辑连接与默认模型"</string>
+    <string name="manage_providers" formatted="false">"管理和切换服务商"</string>
+    <string name="network_diagnostics" formatted="false">"连接诊断与本机检查"</string>
+    <string name="tools_hint" formatted="false">"管理运行库、包镜像、实时搜索、生图、技能与扩展。"</string>
+    <string name="advanced_tools" formatted="false">"搜索、生图与代码工具"</string>
+    <string name="skills" formatted="false">"技能库"</string>
+    <string name="plugins" formatted="false">"MCP 服务与插件"</string>
+    <string name="update_environment" formatted="false">"更新项目环境说明"</string>
+    <string name="edit_contract" formatted="false">"编辑项目规则"</string>
+    <string name="usage_hint" formatted="false">"调整思考深度、上下文窗口和压缩时机，查看用量与缓存。"</string>
+    <string name="budget_action" formatted="false">"思考深度与上下文预算"</string>
+    <string name="bill_action" formatted="false">"本轮用量与缓存"</string>
+    <string name="compact_action" formatted="false">"立即压缩上下文（可能计费）"</string>
+    <string name="metrics_action" formatted="false">"本机性能统计"</string>
+    <string name="security_hint" formatted="false">"管理文件写入、命令审批、系统授权和密钥清除。"</string>
+    <string name="provider_permissions" formatted="false">"服务商默认权限"</string>
+    <string name="session_permissions" formatted="false">"仅修改当前会话权限"</string>
+    <string name="manage_storage" formatted="false">"所有文件访问权限"</string>
+    <string name="external_tools" formatted="false">"高权限转接外部工具 · "</string>
+    <string name="enabled" formatted="false">"已开启"</string>
+    <string name="disabled" formatted="false">"已关闭"</string>
+    <string name="risk_confirmation" formatted="false">"高风险操作确认"</string>
+    <string name="erase_key" formatted="false">"清除当前服务商密钥"</string>
+    <string name="erase_confirm" formatted="false">"清除当前密钥？"</string>
+    <string name="erase_hint" formatted="false">"已保存的密钥和本次会话中的副本会一并清除，项目文件会保留。"</string>
+    <string name="appearance_hint" formatted="false">"切换主题、导入皮肤、更改项目存放位置或找回旧项目。"</string>
+    <string name="project_menu" formatted="false">"新建、导入或导出项目"</string>
+    <string name="speed_settings" formatted="false">"底栏速度显示"</string>
+    <string name="guide_hint" formatted="false">"第一次连接、发送截图、查看成品和回溯改动。"</string>
+    <string name="settings_guide_01" formatted="false">"01   连上服务商"</string>
+    <string name="settings_guide_02" formatted="false">"填入服务商地址和密钥，点连接并开始。模型可随时更换。"</string>
+    <string name="settings_guide_03" formatted="false">"02   描述任务或发张图"</string>
+    <string name="settings_guide_04" formatted="false">"点项目可以发图识图，图片也会计费用量。搜索与绘图需上游支持，可能另收费，普通中转站建议关闭。"</string>
+    <string name="settings_guide_05" formatted="false">"03   先看计划，再动手"</string>
+    <string name="settings_guide_06" formatted="false">"只读规划适合先了解代码。允许修改后可查看改动，写入前会创建本地检查点。用 @ 引用文件前先检查隐私。"</string>
+    <string name="settings_guide_07" formatted="false">"04   找到你的成品"</string>
+    <string name="settings_guide_08" formatted="false">"点项目浏览文件，选导出到下载保存成品。卸载前请备份项目。"</string>
+    <string name="settings_theme_01" formatted="false">"随手机的深浅色设置切换。"</string>
+    <string name="settings_theme_02" formatted="false">"暖炭底色，适合暗处阅读。"</string>
+    <string name="settings_theme_03" formatted="false">"暖纸底色，适合日间阅读。"</string>
+    <string name="settings_theme_04" formatted="false">" · 使用中"</string>
+    <string name="settings_theme_05" formatted="false">"选择不超过 8 千字节的主题文件。仅在本机读取，配色不清晰时自动恢复默认主题。"</string>
+    <string name="settings_import_skin_01" formatted="false">"皮肤格式、大小或对比度不合适，已恢复跟随系统"</string>
+    <string name="settings_storage_01" formatted="false">"服务商名"</string>
+    <string name="settings_storage_02" formatted="false">"公共目录 · "</string>
+    <string name="settings_storage_03" formatted="false">"旧版私有项目"</string>
+    <string name="settings_storage_04" formatted="false">"当前位置\n"</string>
+    <string name="settings_storage_05" formatted="false">"公共项目可被有权限的其他应用读取和修改，卸载后保留。仅打开可信项目。切换会新建对话，原文件留在原处。"</string>
+    <string name="settings_storage_06" formatted="false">"管理所有文件访问权限"</string>
+    <string name="settings_storage_07" formatted="false">"已授权。可在系统中关闭，关闭后使用私有目录。"</string>
+    <string name="settings_storage_08" formatted="false">"在系统设置打开允许开关后返回。未授权也能工作，不会额外计费。"</string>
+    <string name="settings_storage_09" formatted="false">"请在系统设置中找到本应用的文件访问权限"</string>
+    <string name="settings_storage_10" formatted="false">"\n服务商改名后目录保持原名。"</string>
+    <string name="settings_storage_11" formatted="false">"先连接一个服务商"</string>
+    <string name="settings_storage_12" formatted="false">"保存后会为它单独分配工作区。"</string>
+    <string name="settings_storage_13" formatted="false">"仅供本应用使用。卸载或清除应用数据前，请先导出需要的项目。"</string>
+    <string name="settings_storage_14" formatted="false">"访问升级前的共享目录。请在原服务商下打开，文件不会自动公开。"</string>
+    <string name="settings_storage_15" formatted="false">"选择一个未绑定的旧文件夹。不会移动文件或恢复密钥和对话。"</string>
+    <string name="settings_storage_16" formatted="false">"没有找到未绑定的文件夹"</string>
+    <string name="settings_storage_17" formatted="false">"绑定到「"</string>
+    <string name="settings_storage_18" formatted="false">"原目录保留。此文件夹里的代码和规则可能影响任务，只选择自己信任的项目。"</string>
+    <string name="settings_storage_19" formatted="false">"无法绑定，请检查目录与权限"</string>
+    <string name="engine_record_01" formatted="false">"首字 "</string>
+    <string name="engine_record_02" formatted="false">" 单位/秒"</string>
+    <string name="engine_record_03" formatted="false">"遥测保存失败"</string>
+    <string name="engine_on_create_01" formatted="false">"准备就绪"</string>
+    <string name="engine_on_create_02" formatted="false">"本机任务"</string>
+    <string name="engine_on_create_03" formatted="false">"审批与模型提问"</string>
+    <string name="engine_choose_storage_01" formatted="false">"已切换到公共工作区"</string>
+    <string name="engine_choose_storage_02" formatted="false">"公共目录暂不可用，已使用私有目录"</string>
+    <string name="engine_choose_storage_03" formatted="false">"已打开旧版私有项目"</string>
+    <string name="engine_choose_storage_04" formatted="false">"已使用私有目录"</string>
+    <string name="engine_override_permissions_01" formatted="false">"本次会话 · "</string>
+    <string name="engine_override_permissions_02" formatted="false">"服务商默认 · "</string>
+    <string name="engine_notification_01" formatted="false">"等待你的批准"</string>
+    <string name="engine_notification_02" formatted="false">"PocketCode · 本机运行"</string>
+    <string name="engine_notification_03" formatted="false">"打开对话核对本次操作"</string>
+    <string name="engine_notification_04" formatted="false">"停止任务"</string>
+    <string name="engine_mark_01" formatted="false">"域名"</string>
+    <string name="engine_mark_02" formatted="false">"请求超时"</string>
+    <string name="engine_mark_03" formatted="false">"连接中断"</string>
+    <string name="engine_mark_04" formatted="false">"模型不可用"</string>
+    <string name="engine_mark_05" formatted="false">"额度"</string>
+    <string name="engine_mark_06" formatted="false">"已限流"</string>
+    <string name="engine_mark_07" formatted="false">"密钥"</string>
+    <string name="engine_mark_08" formatted="false">"回复不完整"</string>
+    <string name="engine_mark_09" formatted="false">"请求参数"</string>
+    <string name="engine_mark_10" formatted="false">"模型繁忙"</string>
+    <string name="engine_set_effort_01" formatted="false">"思考深度已切换为 "</string>
+    <string name="engine_switch_model_01" formatted="false">"模型已切换为 "</string>
+    <string name="engine_set_allow_termux_su_01" formatted="false">"已开启转接开关，请查看权限组的三项条件"</string>
+    <string name="engine_set_allow_termux_su_02" formatted="false">"已关闭 Root 转接 Termux（下一轮生效）"</string>
+    <string name="engine_set_write_mode_01" formatted="false">"已允许修改项目"</string>
+    <string name="engine_set_write_mode_02" formatted="false">"已切换为只读规划"</string>
+    <string name="engine_stage_image_01" formatted="false">"无法读取图片"</string>
+    <string name="engine_stage_image_02" formatted="false">"图片超过 12MB 上限"</string>
+    <string name="engine_stage_image_03" formatted="false">"图片添加失败"</string>
+    <string name="engine_rewind_checkpoint_01" formatted="false">"回溯代码检查点"</string>
+    <string name="engine_rewind_checkpoint_02" formatted="false">"已回溯到所选检查点（Git 提交历史保持干净）"</string>
+    <string name="engine_export_session_markdown_01" formatted="false">"\n\n- 项目："</string>
+    <string name="engine_save_project_extra_toml_01" formatted="false">"任务运行中，请稍后保存"</string>
+    <string name="engine_save_project_extra_toml_02" formatted="false">"请移除配置中的密钥"</string>
+    <string name="engine_save_project_extra_toml_03" formatted="false">"已保存项目 MCP / 扩展配置（下轮生效）"</string>
+    <string name="engine_save_provider_01" formatted="false">"密钥只可填写在凭据框"</string>
+    <string name="engine_save_provider_02" formatted="false">"已保存服务商 · "</string>
+    <string name="engine_save_provider_03" formatted="false">"系统未保存密钥，本次会话仍可使用"</string>
+    <string name="engine_switch_provider_01" formatted="false">"已切换服务商 · "</string>
+    <string name="engine_switch_provider_02" formatted="false">" · 请补全密钥"</string>
+    <string name="engine_duplicate_provider_01" formatted="false">"已复制服务商 · "</string>
+    <string name="engine_delete_provider_01" formatted="false">"已删除服务商并清除其密钥"</string>
+    <string name="engine_erase_key_01" formatted="false">"已清除当前服务商密钥"</string>
+    <string name="engine_save_01" formatted="false">"本机会话写入失败，请检查可用空间"</string>
+    <string name="engine_safe_text_01" formatted="false">"[已隐藏]"</string>
+    <string name="engine_load_01" formatted="false">"正在读取历史"</string>
+    <string name="engine_load_02" formatted="false">"此对话的原工作区不可用，请恢复授权或原目录绑定后重试"</string>
+    <string name="engine_load_03" formatted="false">"仅恢复显示记录"</string>
+    <string name="engine_load_04" formatted="false">"历史已载入 · 发送时续聊"</string>
+    <string name="engine_load_05" formatted="false">"无法载入历史，请确认当前服务商"</string>
+    <string name="engine_begin_01" formatted="false">"系统未允许启动前台任务，请回到应用重试"</string>
+    <string name="engine_problem_01" formatted="false">"本机操作失败 · "</string>
+    <string name="engine_fail_01" formatted="false">"本机操作完成"</string>
+    <string name="engine_doctor_01" formatted="false">"检查内置核心与外部转接"</string>
+    <string name="engine_test_project_01" formatted="false">"运行已确认的小项目测试"</string>
+    <string name="engine_init_agents_01" formatted="false">"验证工具并更新 AGENTS.md"</string>
+    <string name="engine_init_agents_02" formatted="false">"\n已合并项目 AGENTS.md，手写内容已保留。新对话将读取项目规则。"</string>
+    <string name="engine_import_zip_01" formatted="false">"导入项目副本"</string>
+    <string name="engine_import_zip_02" formatted="false">"文件未打开"</string>
+    <string name="engine_export_zip_01" formatted="false">"正在导出 ZIP"</string>
+    <string name="engine_export_zip_02" formatted="false">"已导出 "</string>
+    <string name="engine_export_zip_03" formatted="false">" 个文件"</string>
+    <string name="engine_diff_01" formatted="false">"正在读取本机改动"</string>
+    <string name="engine_snapshot_01" formatted="false">"还原跟踪文件"</string>
+    <string name="engine_snapshot_02" formatted="false">"保存检查点"</string>
+    <string name="engine_snapshot_03" formatted="false">"已还原跟踪文件"</string>
+    <string name="engine_snapshot_04" formatted="false">"已保存 Git 检查点"</string>
+    <string name="engine_check_connection_01" formatted="false">"正在检查 CLI 连接 · 最多 60 秒"</string>
+    <string name="engine_check_connection_02" formatted="false">"本机检查失败，请检查引擎是否可用"</string>
+    <string name="engine_check_connection_03" formatted="false">"已接通"</string>
+    <string name="engine_check_connection_04" formatted="false">"已停止"</string>
+    <string name="engine_run_probe_01" formatted="false">"公开 API 自检"</string>
+    <string name="engine_run_probe_02" formatted="false">"自检 · "</string>
+    <string name="engine_run_probe_03" formatted="false">"自检结束 · 在模型组的高级连接诊断查看报告"</string>
+    <string name="engine_stop_01" formatted="false">"正在停止连接检查"</string>
+    <string name="engine_stop_02" formatted="false">"正在停止自检"</string>
+    <string name="engine_stop_03" formatted="false">"正在中止"</string>
+    <string name="engine_stop_04" formatted="false">"已停止本机引擎，请检查项目改动"</string>
+    <string name="engine_stop_05" formatted="false">"已停止本轮，请检查项目改动"</string>
+    <string name="engine_prepare_input_01" formatted="false">"引用中含有凭据"</string>
+    <string name="engine_complete_turn_01" formatted="false">"已压缩"</string>
+    <string name="engine_complete_turn_02" formatted="false">"已完成"</string>
+    <string name="engine_complete_turn_03" formatted="false">"核对本轮文件变化"</string>
+    <string name="engine_complete_turn_04" formatted="false">"回合后 · 回复"</string>
+    <string name="engine_complete_turn_05" formatted="false">"已完成 · 检查点未保存"</string>
+    <string name="engine_check_skills_01" formatted="false">"核对原生技能目录"</string>
+    <string name="engine_check_skills_02" formatted="false">"已启用 · "</string>
+    <string name="engine_check_skills_03" formatted="false">"已停用 · "</string>
+    <string name="engine_check_skills_04" formatted="false">"原生引擎没有返回技能"</string>
+    <string name="engine_refresh_registry_01" formatted="false">"获取原生 MCP 状态"</string>
+    <string name="engine_fork_01" formatted="false">"分叉原生对话"</string>
+    <string name="engine_fork_02" formatted="false">"未找到对应的回合后检查点"</string>
+    <string name="engine_fork_03" formatted="false">"回溯失败，已恢复工作树备份"</string>
+    <string name="engine_fork_04" formatted="false">"分支 · "</string>
+    <string name="engine_fork_05" formatted="false">"已分叉并回溯共享工作树"</string>
+    <string name="engine_fork_06" formatted="false">"已分叉 · 项目文件保持不变"</string>
+    <string name="engine_send_01" formatted="false">"任务包含疑似密钥，已阻止发送"</string>
+    <string name="engine_send_02" formatted="false">"正在压缩历史"</string>
+    <string name="engine_send_03" formatted="false">"启动本机 Codex"</string>
+    <string name="engine_send_04" formatted="false">"请查看附带的图片"</string>
+    <string name="engine_send_05" formatted="false">"\n[已附带 "</string>
+    <string name="engine_send_06" formatted="false">" 张图片]"</string>
+    <string name="engine_send_07" formatted="false">"回合前"</string>
+    <string name="engine_send_08" formatted="false">"未能准备引用、技能或回合前检查点，请检查后重试"</string>
+    <string name="engine_send_09" formatted="false">"Git 初始化没有完成，本轮仍会尝试运行 Codex。请检查本机引擎，改动与回滚可能不可用。"</string>
+    <string name="engine_send_10" formatted="false">"本机引擎正在处理"</string>
+    <string name="engine_dispatch_01" formatted="false">"无法读取当前引擎事件"</string>
+    <string name="engine_retry_notice_01" formatted="false">"正在重连 · 第 "</string>
+    <string name="engine_turn_began_01" formatted="false">"等待模型回复"</string>
+    <string name="engine_reply_seen_01" formatted="false">"正在回复"</string>
+    <string name="engine_reply_seen_02" formatted="false">"收到回复，等待完成"</string>
+    <string name="engine_exited_01" formatted="false">"命令行未返回完成事件 · 退出码 "</string>
+    <string name="engine_exited_02" formatted="false">"引擎已退出 · "</string>
+    <string name="engine_exited_03" formatted="false">"，请查看本机检查"</string>
+    <string name="engine_open_rpc_01" formatted="false">"引擎输入已关闭"</string>
+    <string name="engine_open_rpc_02" formatted="false">"会话标识不匹配"</string>
+    <string name="engine_open_rpc_03" formatted="false">"原生权限与所选不符，已停止"</string>
+    <string name="engine_start_turn_01" formatted="false">"上下文压缩中"</string>
+    <string name="engine_call_01" formatted="false">" 未完成 · 错误码 "</string>
+    <string name="engine_event_01" formatted="false">"需要你批准"</string>
+    <string name="engine_event_02" formatted="false">"当前版本暂不支持此交互，已拒绝。"</string>
+    <string name="engine_event_03" formatted="false">"计划"</string>
+    <string name="engine_event_04" formatted="false">"继续执行"</string>
+    <string name="engine_event_05" formatted="false">"已中止"</string>
+    <string name="engine_event_06" formatted="false">"本轮未完成"</string>
+    <string name="engine_decide_01" formatted="false">"已提交决定"</string>
+    <string name="engine_decide_02" formatted="false">"审批没有送达"</string>
+    <string name="tools_title">项目工具与导出</string>
+    <string name="assistant_title">"编程助手"</string>
+    <string name="probe_stream">单向流式</string>
+    <string name="probe_socket">双向长连接</string>
+    <string name="checkpoints_action">检查点与代码回溯</string>
+    <string name="export_chat_action">导出当前对话</string>
+    <string name="memory140">查看指令来源</string>
+    <string name="handoff140">编辑交接单</string>
+    <string name="act140">执行修改</string>
+    <string name="oracle140">仅下一轮高推理</string>
+</resources>

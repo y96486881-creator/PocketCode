@@ -1,0 +1,10 @@
+<resources>
+    <color name="night_background">#1B1917</color>
+    <color name="night_accent">#82B1F2</color>
+    <color name="day_background">#F7F5F0</color>
+    <color name="day_accent">#28508C</color>
+    <color name="brand_ink">#183361</color>
+    <color name="brand_mint">#28508C</color>
+    <color name="brand_highlight">#BDD7F9</color>
+    <color name="icon_ink">#ffffff</color>
+</resources>

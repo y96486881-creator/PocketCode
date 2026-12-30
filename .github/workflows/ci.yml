@@ -1,0 +1,39 @@
+name: Source checks
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  source:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@08c6903cd8c0fde910a37f88322edcfb5dd907a8 # v5.0.0
+        with:
+          persist-credentials: false
+      - name: Check the source distribution
+        run: |
+          python3 -B -m unittest discover -s tests -p test_release.py
+          python3 -B tools/scan-release.py .
+          python3 -B tools/package-source.py
+      - name: Select JDK 17 and Android SDK 36
+        run: |
+          echo "JAVA_HOME=$JAVA_HOME_17_X64" >> "$GITHUB_ENV"
+          echo "$JAVA_HOME_17_X64/bin" >> "$GITHUB_PATH"
+          if [[ ! -f "$ANDROID_HOME/platforms/android-36/android.jar" || ! -x "$ANDROID_HOME/build-tools/36.0.0/aapt2" ]]; then
+            "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --install "platforms;android-36" "build-tools;36.0.0"
+          fi
+      - name: Fetch pinned JARs and run JVM tests
+        run: |
+          python3 -B tools/dependencies.py --fetch
+          bash tools/check-source.sh
+      - name: Confirm local JARs stay out of the archive
+        run: |
+          python3 -B tools/package-source.py --output "$RUNNER_TEMP/source"
+          archive="PocketCode-$(python3 -B tools/project_version.py)-GitHub.zip"
+          cmp "out/$archive" "$RUNNER_TEMP/source/$archive"

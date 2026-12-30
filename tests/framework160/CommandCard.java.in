@@ -1,0 +1,99 @@
+package dev.spike.codex;
+
+import org.json.JSONObject;
+import static dev.spike.codex.Framework160.ok;
+
+/** Record the actual ViewHolder's line and visibility choices. No Android layout is simulated. */
+final class CommandCard {
+    private static final class TextUtils { enum TruncateAt { END } }
+    private static final class Lines extends TextView {
+        boolean single, horizontal;
+        int max;
+        Lines(MainActivity ui){super(ui);}
+        void setSingleLine(boolean value){single=value;}
+        void setHorizontallyScrolling(boolean value){horizontal=value;}
+        void setMaxLines(int count){max=count;}
+    }
+    private final MainActivity ui=new MainActivity();
+    private final LinearLayout card=ui.col();
+    private final Lines title=new Lines(ui),body=new Lines(ui);
+    private final ScrollView viewport=new ScrollView(ui);
+    private final LinearLayout commandActions=ui.row();
+    private final TimelineWindow window=new TimelineWindow(true);
+    private final String key="cmd";
+    private SessionState.Row row;
+    private String text;
+    private SignalArt.Rail rail=new SignalArt.Rail();
+    private boolean wasCurrent;
+
+    CommandCard(){
+        card.addView(title);
+        viewport.addView(body);
+        card.addView(viewport);
+        card.addView(new View(ui));
+        addCommandActions();
+        card.addView(commandActions);
+    }
+
+    void fold(String id) {
+        window.toggleDetail(id);
+        bind(window.state);
+    }
+
+    // HOLDER_METHODS
+
+    private void bind(SessionState state){
+        window.sync(state,false);
+        row=state.rows.get(key);
+        text=row.value;
+        tool();
+    }
+
+    void check(int code){
+        SessionState state=new SessionState();
+        state.clear("thread");
+        state.start("turn");
+        JSONObject event=J.obj("threadId","thread","turnId","turn","itemId",key);
+        JSONObject progress=J.obj("id","progress","type","agentMessage","text","正在核对","phase","commentary");
+        state.event("item/completed",J.put(event,"item",progress));
+        JSONObject cmd=J.obj("id",key,"type","commandExecution","command","print 200 lines");
+        state.event("item/started",J.put(event,"item",cmd));
+        String label="exit "+code+" ";
+        for(int n=1;n<=200;n++){
+            state.event("item/commandExecution/outputDelta",J.put(event,"delta","line "+n+"\n"));
+            bind(state);
+            if(!title.single || !title.text.contains("s · ") || body.horizontal || body.max!=body.text.length()+1
+                    || body.text.lines().count()!=n || window.position("progress")<0)
+                throw new AssertionError(label+"running card");
+        }
+        ok(body.text.endsWith("line 199\nline 200\n") && body.visibility==View.VISIBLE,
+                label+"current command automatically expanded");
+        ok(viewport.visibility==View.VISIBLE && commandActions.visibility==View.VISIBLE,
+                label+"running viewport and command actions");
+        window.toggleDetail(key);
+        bind(state);
+        ok(body.visibility==View.GONE && commandActions.visibility==View.GONE,label+"running manual collapse");
+        window.toggleDetail(key);
+        bind(state);
+        ok(body.text.startsWith("line 1\n") && commandActions.visibility==View.VISIBLE,label+"running manual reopen");
+        state.event("item/completed",J.put(event,"item",J.put(cmd,"exitCode",code)));
+        bind(state);
+        ok(title.single && title.text.startsWith("▸ ") && card.getChildAt(2).visibility==View.GONE
+                && viewport.visibility==View.GONE && body.visibility==View.GONE
+                && body.text.isEmpty() && commandActions.visibility==View.GONE
+                && (code==0 || title.text.contains("失败 · 退出 "+code)),
+                label+"finished card fully hidden with exit badge");
+        window.toggleDetail(key);
+        bind(state);
+        ok(body.visibility==View.VISIBLE && !body.horizontal && body.max==body.text.length()+1
+                && body.text.lines().count()==200,label+"full command output on demand");
+        ok(viewport.visibility==View.VISIBLE && commandActions.visibility==View.VISIBLE,label+"viewport and actions");
+        commandActions.click("复制输出");
+        ok(ui.outcome.equals(body.text) && ui.outcome.startsWith("line 1\n"),label+"copy full stdout");
+        commandActions.click("全屏查看");
+        ok(ui.outcome.equals("log:"+body.text),label+"open read-only log");
+        commandActions.click("收起 ▲");
+        ok(title.single && title.text.startsWith("▸ ") && body.visibility==View.GONE
+                && viewport.visibility==View.GONE && commandActions.visibility==View.GONE,label+"collapse hides body");
+    }
+}

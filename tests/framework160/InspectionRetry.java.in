@@ -1,0 +1,72 @@
+package dev.spike.codex;
+import java.io.IOException;
+import java.util.concurrent.Executor;
+import org.json.JSONObject;
+import static dev.spike.codex.InspectionPolicy.*;
+
+// Exercise the production launch/work callbacks without invoking Android or su.
+final class InspectionRetry extends MainActivity {
+    final InspectionRetry ui=this;
+    final Executor net=Runnable::run;
+    final String sourceDir="fixture";
+    final EditText target=new EditText(this);
+    final TextView start=new TextView(this),status=new TextView(this);
+    final LinearLayout nodes=col(),actions=col();
+    final Picture picture=new Picture();
+    InspectionClient client;
+    JSONObject page=J.obj();
+    byte[] image={1};
+    boolean busy,marked,temporary,fused=true;
+    void temporaryLaunch(String base,String pkg,ProjectRules rules){throw new AssertionError();}
+    Runnable callback;
+    static class Build {static class VERSION {static final int SDK_INT=36;}}
+    static class RootGate {
+        enum Step {READY}
+        Step step=Step.READY;
+        static RootGate current(Object e){return new RootGate();}
+        String reason(){throw new AssertionError();}
+    }
+    static class Picture {
+        void setImageDrawable(Object value){}
+        void setImageBitmap(Object value){throw new AssertionError();}
+    }
+    static class BitmapFactory {static Object decodeByteArray(byte[] b,int off,int n){throw new AssertionError();}}
+    class InspectionClient {
+        boolean closed;
+        void close(){closed=true;}
+        JSONObject start(String base,String pkg)throws IOException{
+            if(closed || !busy || start.enabled || target.enabled)throw new AssertionError();
+            if(pkg.equals("org.wrong.preview"))throw new SecurityException();
+            if(pkg.equals("org.timeout.preview"))throw new IOException();
+            return J.obj("package",pkg);
+        }
+    }
+    interface Task {JSONObject run() throws Exception;}
+    InspectionRetry getApplicationInfo(){return this;}
+    String getPackageName(){return "dev.spike.codex";}
+    ProjectRules rules(){return new ProjectRules(new java.io.File("."),false,"");}
+    boolean current(){return true;}
+    void runOnUiThread(Runnable r){callback=r;}
+    void stop(){throw new AssertionError("must keep panel open");}
+    void styleSelection(){}
+    void preflight(org.json.JSONArray data){}
+    void render(JSONObject result){page=result;}
+    // PANEL_METHODS
+
+    static void checkRetry(){
+        InspectionRetry panel=new InspectionRetry();
+        panel.start.setOnClickListener(v->panel.launch());
+        for(String pkg:new String[]{"org.wrong.preview","org.timeout.preview","org.fixed.preview"}){
+            InspectionClient previous=panel.client;
+            panel.target.setText(pkg);
+            panel.start.click("");
+            if(panel.client==previous || previous!=null&&!previous.closed || !panel.busy)throw new AssertionError(pkg);
+            panel.callback.run();
+            if(panel.busy || panel.image!=null)throw new AssertionError(pkg);
+            if(pkg.equals("org.fixed.preview")){
+                if(!pkg.equals(J.s(panel.page,"package")) || panel.fused || panel.client.closed)throw new AssertionError(pkg);
+            } else if(panel.page!=null || !panel.client.closed || !panel.start.enabled || !panel.target.enabled
+                    || panel.actions.getVisibility()!=View.GONE)throw new AssertionError(pkg);
+        }
+    }
+}
